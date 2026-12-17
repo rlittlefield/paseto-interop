@@ -1,12 +1,26 @@
+import warnings
+
 from harness import Unsupported, serve, text
 
+import paseto
 from paseto.keys.asymmetric_key import AsymmetricPublicKey, AsymmetricSecretKey
 from paseto.keys.symmetric_key import SymmetricKey
 from paseto.protocols.v2 import ProtocolVersion2
 from paseto.protocols.v3 import ProtocolVersion3
 from paseto.protocols.v4 import ProtocolVersion4
 
-PROTOCOLS = {"v2": ProtocolVersion2, "v3": ProtocolVersion3, "v4": ProtocolVersion4}
+warnings.filterwarnings("ignore", category=paseto.PasetoExperimentalWarning)
+
+from paseto.experimental.v5 import ProtocolVersion5  # noqa: E402
+from paseto.experimental.v6 import ProtocolVersion6  # noqa: E402
+
+PROTOCOLS = {
+    "v2": ProtocolVersion2,
+    "v3": ProtocolVersion3,
+    "v4": ProtocolVersion4,
+    "v5": ProtocolVersion5,
+    "v6": ProtocolVersion6,
+}
 
 
 def extras(job):

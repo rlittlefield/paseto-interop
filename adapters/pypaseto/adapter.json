@@ -1,6 +1,23 @@
 {
   "library": "pypaseto",
   "package": "paseto (PyPI)",
-  "run": ["sh", "-c", "PYTHONPATH=../_shared/python exec \"$OUT/venv/bin/python\" adapter.py"],
-  "features": ["v2.local", "v2.public", "v3.local", "v3.public", "v4.local", "v4.public", "paserk"]
+  "run": [
+    "sh",
+    "-c",
+    "PYTHONPATH=../_shared/python exec \"$OUT/venv/bin/python\" adapter.py"
+  ],
+  "features": [
+    "v2.local",
+    "v2.public",
+    "v3.local",
+    "v3.public",
+    "v4.local",
+    "v4.public",
+    "v5.local",
+    "v5.public",
+    "v6.local",
+    "v6.public",
+    "paserk"
+  ],
+  "remark": "Its v5 and v6 support is marked experimental."
 }

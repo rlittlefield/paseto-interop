@@ -24,7 +24,8 @@ MATRIX_PATH = "data/implementations.json"
 VECTORS_REPO = "paseto-standard/test-vectors"
 VECTORS_COMMIT = "ab6a5cc6cb5ce3a833051e299a9e4e60db426699"
 
-TOKEN_FEATURES = [f"v{v}.{p}" for v in (1, 2, 3, 4) for p in ("local", "public")]
+VERSIONS = ("v1", "v2", "v3", "v4", "v5", "v6")
+TOKEN_FEATURES = [f"{v}.{p}" for v in VERSIONS for p in ("local", "public")]
 S_SAMPLES = 30
 PASERK_TYPES = ["local", "secret", "public", "lid", "sid", "pid"]
 
@@ -83,7 +84,7 @@ def pem_to_hex(pem):
 def load_vectors():
     """The official token vectors, as decode jobs with what each should give."""
     jobs = []
-    for version in ("v1", "v2", "v3", "v4"):
+    for version in VERSIONS:
         url = f"https://raw.githubusercontent.com/{VECTORS_REPO}/{VECTORS_COMMIT}/{version}.json"
         for test in json.loads(fetch(url))["tests"]:
             purpose = test["token"].split(".")[1]
@@ -108,10 +109,11 @@ def load_vectors():
                     "token": test["token"],
                     "footer": test["footer"],
                     # some v1 and v2 vectors give one, only to show that it's ignored
-                    "implicit": test["implicit-assertion"] if version in ("v3", "v4") else "",
+                    "implicit": test["implicit-assertion"] if version not in ("v1", "v2") else "",
                     "key": key,
                     "pem": pem,
-                    "expected": test["payload"],
+                    "expected": test.get("payload"),
+                    "comment": test.get("comment"),
                 }
             )
     return jobs
@@ -168,7 +170,7 @@ def build(adapter):
 def run_jobs(adapter, jobs, idle=120, max_restarts=20):
     """Run jobs through one adapter. If it dies or hangs, blame that job and carry on."""
     answers, waiting, restarts = {}, list(jobs), 0
-    hidden = ("expected", "feature", "case", "kind", "producer")
+    hidden = ("expected", "feature", "case", "kind", "producer", "comment")
     while waiting:
         if restarts > max_restarts:
             for job in waiting:
@@ -282,7 +284,7 @@ def encode_jobs(keys):
             if purpose == "local":
                 job["key"] = key["local"]
             else:
-                job |= {"key": key["secret"], "pem": key["secret_pem"], "public": key["public"]}
+                job |= {"key": key["secret"], "pem": key.get("secret_pem"), "public": key["public"]}
             jobs.append(job)
             if feature == "v3.public" and case == "basic":
                 # Only to see whether the library makes high S, low S or both. Each has its own
@@ -302,7 +304,7 @@ def decode_job(encoded, token, producer, keys, key_set="main"):
     if purpose == "local":
         job["key"] = key["local"]
     else:
-        job |= {"key": key["public"], "pem": key["public_pem"]}
+        job |= {"key": key["public"], "pem": key.get("public_pem")}
     return job
 
 
@@ -353,7 +355,7 @@ def s_form_jobs(good, keys):
 
 def paserk_jobs(keys):
     jobs = []
-    for version in ("v1", "v2", "v3", "v4"):
+    for version in VERSIONS:
         for kind in PASERK_TYPES:
             source = {"local": "local", "lid": "local", "secret": "secret", "sid": "secret"}.get(kind, "public")
             key = keys[version][source]
@@ -400,7 +402,14 @@ def main():
         (adapter["out"] / "run.log").unlink(missing_ok=True)
 
     def mine(adapter, jobs):
-        return [job for job in jobs if job["feature"] in adapter["features"]]
+        versions = {feature.split(".")[0] for feature in adapter["features"]}
+        return [
+            job
+            for job in jobs
+            if job["feature"] in adapter["features"]
+            # k5 and k6 keys are only for libraries with v5 or v6 tokens
+            and (job["version"] in versions or job["version"] not in ("v5", "v6"))
+        ]
 
     def everywhere(jobs):
         return run_everywhere({n: (a, mine(a, jobs)) for n, a in ready.items()}, options.workers)

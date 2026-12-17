@@ -13,8 +13,8 @@ isn't a JSON object with an `id` is ignored. Byte values are lowercase hex.
 
 * `payload` is the claims as JSON text. `footer` and `implicit` are text, and `""` means none.
 * `key` is the raw key: 32 bytes for local; the 64-byte Ed25519 key pair or its 32-byte public key
-  for v2 and v4; the 48-byte scalar or 49-byte compressed point for v3; PKCS#1 DER (secret) or
-  SPKI DER (public) for v1. `pem` is the same key as PEM, for public tokens.
+  for v2 and v4; the 32-byte seed or the ML-DSA public key for v5 and v6; the 48-byte scalar or 49-byte compressed point for v3; PKCS#1 DER (secret) or
+  SPKI DER (public) for v1. `pem` is the same key as PEM, for public tokens up to v4.
 * `public` is the public key that goes with a secret `key`, for libraries that want both.
 * For `decode`, `footer` is the footer to expect. Give it to the library if it takes one.
 * PASERK types are `local`, `secret`, `public`, `lid`, `sid` and `pid`.
@@ -42,6 +42,8 @@ claim checks such as expiry if the library allows it, since some official test v
   "note": "an older release, kept for comparison: left out of the totals"
 }
 ```
+
+Something that isn't on paseto.io's list also needs a `language` and a `url`.
 
 `features` is everything the library can do, whether or not paseto.io lists it. `absent` is for
 things paseto.io lists that the library doesn't have. The last five are optional, and `reference` is only for paragonie/paseto: its verdict decides. `run` and `build.sh` start in the adapter's

@@ -1,0 +1,19 @@
+{
+  "library": "paseto.io sandbox",
+  "language": "JavaScript",
+  "url": "https://paseto.io/demo",
+  "package": "github.com/paragonie/paseto-io",
+  "run": ["node", "adapter.mjs"],
+  "features": [
+    "v3.local",
+    "v3.public",
+    "v4.local",
+    "v4.public",
+    "v5.local",
+    "v5.public",
+    "v6.local",
+    "v6.public",
+    "paserk"
+  ],
+  "remark": "The code behind the demo page, which isn't a library."
+}

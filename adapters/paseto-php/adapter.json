@@ -11,6 +11,10 @@
     "v3.public",
     "v4.local",
     "v4.public",
+    "v5.local",
+    "v5.public",
+    "v6.local",
+    "v6.public",
     "paserk"
   ],
   "absent": {

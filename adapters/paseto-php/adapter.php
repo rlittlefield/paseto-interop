@@ -4,24 +4,26 @@ declare(strict_types=1);
 require getenv('OUT') . '/vendor/autoload.php';
 
 use ParagonIE\Paserk\Types\{Lid, Local, Pid, PublicType, SecretType, Sid};
-use ParagonIE\Paseto\Keys\{AsymmetricPublicKey, AsymmetricSecretKey, SymmetricKey};
-use ParagonIE\Paseto\Protocol\{Version3, Version4};
+use ParagonIE\Paseto\Keys\{AsymmetricPublicKey, AsymmetricSecretKey, Base, SymmetricKey};
+use ParagonIE\Paseto\Protocol\{Version3, Version4, Version5, Version6};
 
 // Deprecation notices would otherwise be printed among the answers.
 ini_set('display_errors', 'stderr');
 
 final class Unsupported extends Exception {}
 
-function protocol(stdClass $job): Version3|Version4
+function protocol(stdClass $job): Version3|Version4|Version5|Version6
 {
     return match ($job->version) {
         'v3' => new Version3(),
         'v4' => new Version4(),
+        'v5' => new Version5(),
+        'v6' => new Version6(),
         default => throw new Unsupported("no {$job->version}"),
     };
 }
 
-function keyFor(stdClass $job, string $kind): SymmetricKey|AsymmetricSecretKey|AsymmetricPublicKey
+function keyFor(stdClass $job, string $kind): Base\SymmetricKey|Base\AsymmetricSecretKey|Base\AsymmetricPublicKey
 {
     $raw = hex2bin($job->key);
     $encoded = rtrim(strtr(base64_encode($raw), '+/', '-_'), '=');

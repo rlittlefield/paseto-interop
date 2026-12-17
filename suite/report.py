@@ -2,7 +2,7 @@
 
 import judge
 
-FEATURES = [f"v{v}.{p}" for v in (1, 2, 3, 4) for p in ("local", "public")] + ["paserk"]
+FEATURES = [f"v{v}.{p}" for v in (1, 2, 3, 4, 5, 6) for p in ("local", "public")] + ["paserk"]
 CLAIMED = {"works": "✅", "partly": "⚠️", "broken": "❌", "absent": "🚫", "unchecked": "❔"}
 UNCLAIMED = {"works": "➕", "partly": "➕⚠️", "broken": "➕❌", "unchecked": "➕❔", "absent": ""}
 
@@ -17,41 +17,88 @@ def label(library):
     return f"[{library['library']}]({library['url']})", " ".join(tested)
 
 
-def count(results):
-    claims = {}
-    for library in results["libraries"]:
-        if library.get("note"):
-            continue  # an older release, shown for comparison
-        for feature in library["features"].values():
-            if feature["claimed"]:
-                claims[feature["status"]] = claims.get(feature["status"], 0) + 1
-    return claims
+CATEGORIES = {
+    "Creates tokens": "others read its tokens with the right contents",
+    "Reads tokens": "it reads the other libraries' tokens",
+    "Official vectors": "it reads the official tokens",
+    "Rejects malformed": "it rejects the official tokens that must fail",
+    "Rejects forged": "it rejects tokens with changed contents or the wrong key",
+    "Signs low S": "its v3.public signatures always have a low S, as the reference implementation requires",
+    "PASERK": "it reads and writes keys and key IDs correctly",
+}
 
 
-def totals(results):
-    claims = count(results)
-    tested = sum(claims.get(s, 0) for s in CLAIMED)
-    lines = [
-        f"**{sum(claims.values())}** claims on paseto.io, **{tested}** tested:",
-        "",
-        f"* ✅ {claims.get('works', 0)} work",
-        f"* ⚠️ {claims.get('partly', 0)} work, with problems",
-        f"* ❌ {claims.get('broken', 0)} don't interoperate",
-        f"* 🚫 {claims.get('absent', 0)} aren't in the current release",
-    ]
-    if claims.get("unchecked"):
-        lines.append(f"* ❔ {claims['unchecked']} have nothing to check them against")
-    untested = claims.get("no adapter", 0) + claims.get("build failed", 0)
-    lines.append(f"* · {untested} not tested yet")
-    return lines
+def versions(library):
+    """Such as "v2 v3 v4", with the purpose if it only has one of them."""
+    found = []
+    for version in ("v1", "v2", "v3", "v4", "v5", "v6"):
+        has = [p for p in ("local", "public") if "cases" in library["features"][f"{version}.{p}"]]
+        if has:
+            found.append(version if len(has) == 2 else f"{version}.{has[0]}")
+    return " ".join(found)
+
+
+def scores(library):
+    """For each category, how many tests passed out of how many, over all the versions it has."""
+    features = library["features"]
+    tokens = [f for f in features.values() if "cases" in f]
+    cases = [case for feature in tokens for case in feature["cases"].values()]
+    created = [case["creates"] for case in cases if case["creates"] is not None]
+
+    def add(pairs):
+        pairs = list(pairs)
+        return sum(good for good, _ in pairs), sum(total for _, total in pairs)
+
+    makes = features["v3.public"].get("s", {}).get("makes", [])
+    return {
+        "Creates tokens": (sum(created), len(created)),
+        "Reads tokens": add(case["reads"] for case in cases),
+        "Official vectors": add(f["vectors"] for f in tokens),
+        "Rejects malformed": add(f["bad_vectors"] for f in tokens),
+        "Rejects forged": add(f["forgeries"] for f in tokens),
+        "Signs low S": (int("high" not in makes), 1) if makes else (0, 0),
+        "PASERK": tuple(features["paserk"].get("correct", (0, 0))),
+    }
+
+
+def score_cell(category, good, total):
+    if not total:
+        return "–"
+    if category == "Signs low S":
+        return "✅" if good else "❌"
+    if good == total:
+        return f"✅ {total}"
+    return f"{'⚠️' if good else '❌'} {good}/{total}"
+
+
+def tested(results):
+    return [l for l in results["libraries"] if any("cases" in f for f in l["features"].values())]
+
+
+def by_library(results):
+    out = ["## Results by library", ""]
+    out += ["✅ passed all, ⚠️ passed some, ❌ passed none, – doesn't have it. The numbers are tests passed.", ""]
+    out += ["| Library | Versions | " + " | ".join(CATEGORIES) + " |"]
+    out += ["|" + " --- |" * (len(CATEGORIES) + 2)]
+    for library in tested(results):
+        cells = [score_cell(name, *score) for name, score in scores(library).items()]
+        out.append("| " + " | ".join([label(library)[0], versions(library), *cells]) + " |")
+    out += ["", *(f"* **{name}**: {meaning}" for name, meaning in CATEGORIES.items())]
+    missing = [library for library in results["libraries"] if library not in tested(results)]
+    if missing:
+        out += ["", "Not tested yet: " + ", ".join(label(library)[0] for library in missing) + "."]
+    return out
 
 
 def render(results):
     sources = results["sources"]
     out = ["# PASETO interoperability report", ""]
     out += [f"Run on {sources['date']}, against `{sources['matrix']}` and `{sources['vectors']}`.", ""]
-    out += totals(results)
-    out += ["", "## Claims", ""]
+    out += by_library(results)
+    out += ["", "## By version", ""]
+    out += ["✅ works, ⚠️ works with problems, ❌ doesn't interoperate, 🚫 is listed on paseto.io but isn't in the"]
+    out += ["current release, ❔ has nothing to check it against, · isn't tested yet. ➕ means that paseto.io doesn't"]
+    out += ["list it, but the library has it. Blank means neither.", ""]
     out += ["| Library | Language | Tested | " + " | ".join(FEATURES) + " |"]
     out += ["|" + " --- |" * (len(FEATURES) + 3)]
     for library in results["libraries"]:
@@ -62,7 +109,7 @@ def render(results):
             tested += " (build failed)"
         cells = [symbol(library["features"][f]) for f in FEATURES]
         out.append("| " + " | ".join([name, library["language"], tested, *cells]) + " |")
-    out += ["", "➕ means it isn't listed on paseto.io, but the library has it. Blank means neither.", ""]
+    out.append("")
 
     out += ["## Problems", ""]
     for library in results["libraries"]:
@@ -134,10 +181,17 @@ def escape(text):
 
 
 def summary(results):
-    lines = ["", *(line.replace("**", "") for line in totals(results)), ""]
+    """The table by library as plain text, for the terminal."""
+    rows = [["Library", "Versions", *CATEGORIES]]
+    for library in tested(results):
+        cells = []
+        for name, (good, total) in scores(library).items():
+            failed = "FAIL" if name == "Signs low S" else f"FAIL {total - good} of {total}"
+            cells.append("-" if not total else "pass" if good == total else failed)
+        rows.append([library["adapter"], versions(library), *cells])
+    widths = [max(len(row[column]) for row in rows) for column in range(len(rows[0]))]
+    lines = ["", *("  ".join(cell.ljust(w) for cell, w in zip(row, widths)).rstrip() for row in rows)]
     for library in results["libraries"]:
-        for feature, result in library["features"].items():
-            if result["claimed"] and result["status"] in ("partly", "broken", "build failed"):
-                problem = (result.get("problems") or ["see the build log"])[0]
-                lines.append(f"{library['adapter']} {feature}: {result['status']}: {problem[:140]}")
+        if library.get("build_error"):
+            lines.append(f"{library['adapter']}: the build failed")
     return "\n".join(lines)

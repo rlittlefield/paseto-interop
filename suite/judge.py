@@ -34,7 +34,7 @@ def paserk(version, kind, key):
     if kind == plain:
         return text
     data = f"{header}{kind}.{text}".encode()
-    if version in ("v1", "v3"):
+    if version in ("v1", "v3", "v5"):
         hashed = hashlib.sha384(data).digest()[:33]
     else:
         hashed = hashlib.blake2b(data, digest_size=33).digest()
@@ -152,8 +152,13 @@ class Outcome:
 
 LOW_S_ONLY = "only with a low S"
 
-# What the official vectors that must fail are testing, by the end of their names.
-BAD_VECTORS = {"F-4": "base64url with stray bits at the end", "F-5": "base64url with = padding"}
+# What some official v3 and v4 vectors that must fail are testing. The v5 and v6 ones say it themselves.
+BAD_VECTORS = {
+    "3-F-4": "base64url with stray bits at the end",
+    "4-F-4": "base64url with stray bits at the end",
+    "3-F-5": "base64url with = padding",
+    "4-F-5": "base64url with = padding",
+}
 
 
 def short(text, limit=160):
@@ -218,7 +223,7 @@ def judge_tokens(outcome, name, feature):
     good, total = cases["basic"]["reads"]
     read_basic = good * 2 > total
 
-    counts = {}
+    counts, comments = {}, {}
     for kind, label in (("vector", "vectors"), ("bad-vector", "bad_vectors")):
         jobs = [j for j in outcome.reads if j["feature"] == feature and j["kind"] == kind]
         wrong = []
@@ -229,13 +234,14 @@ def judge_tokens(outcome, name, feature):
             )
             if failed:
                 wrong.append((job["case"], failed))
+                comments[job["case"]] = job["comment"]
         counts[label] = [len(jobs) - len(wrong), len(jobs)]
         if wrong:
             if kind == "vector":
                 names = ", ".join(case for case, _ in wrong)
                 problems.append(f"fails official vectors {names}: {short(wrong[0][1])}")
             for case in (case for case, _ in wrong if kind == "bad-vector"):
-                about = BAD_VECTORS.get(case[2:], "see the vector")
+                about = BAD_VECTORS.get(case) or comments[case] or "see the vector"
                 problems.append(f"accepts official vector {case}, which must fail ({about})")
 
     forged = [j for j in outcome.forged if j["feature"] == feature]
@@ -305,8 +311,8 @@ def judge_paserk(outcome, name):
     problems, works = [], []
     tried = 0
     for job in outcome.paserk_jobs:
-        answer = outcome.paserks[name, job["id"]]
-        if answer.get("unsupported"):
+        answer = outcome.paserks.get((name, job["id"]))
+        if answer is None or answer.get("unsupported"):
             continue
         tried += 1
         action = "writing" if job["op"] == "paserk-encode" else "reading"
@@ -326,9 +332,18 @@ def results(outcome, matrix, adapters, token_features):
     by_library = collections.defaultdict(list)
     for adapter in adapters.values():
         by_library[adapter["library"]].append(adapter)
-    unknown = set(by_library) - {entry["name"] for entry in matrix}
-    if unknown:
-        raise SystemExit(f"Adapters for libraries that aren't in the matrix: {sorted(unknown)}")
+    listed = {entry["name"] for entry in matrix}
+    for adapter in adapters.values():
+        if adapter["library"] not in listed:
+            if "url" not in adapter:
+                raise SystemExit(f"{adapter['library']} isn't on paseto.io's list, so its adapter.json needs a url")
+            matrix = [*matrix, {
+                "name": adapter["library"],
+                "language": adapter["language"],
+                "url": adapter["url"],
+                "features": {},
+            }]
+            listed.add(adapter["library"])
 
     for entry in matrix:
         for adapter in by_library[entry["name"]] or [None]:

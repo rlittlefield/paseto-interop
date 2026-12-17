@@ -2,53 +2,93 @@
 
 Run on 2026-12-17, against `paragonie/paseto-io@909b5fee3db5aaad854cadcb991d0247bd41e814` and `paseto-standard/test-vectors@ab6a5cc6cb5ce3a833051e299a9e4e60db426699`.
 
-**164** claims on paseto.io, **146** tested:
+## Results by library
 
-* ✅ 118 work
-* ⚠️ 21 work, with problems
-* ❌ 2 don't interoperate
-* 🚫 4 aren't in the current release
-* ❔ 1 have nothing to check them against
-* · 18 not tested yet
+✅ passed all, ⚠️ passed some, ❌ passed none, – doesn't have it. The numbers are tests passed.
 
-## Claims
+| Library | Versions | Creates tokens | Reads tokens | Official vectors | Rejects malformed | Rejects forged | Signs low S | PASERK |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [paragonie/paseto](https://github.com/paragonie/paseto) | v3 v4 v5 v6 | ✅ 40 | ✅ 329 | ✅ 44 | ✅ 40 | ✅ 80 | ✅ | ✅ 36 |
+| [pypaseto](https://github.com/rlittlefield/pypaseto) | v2 v3 v4 v5 v6 | ✅ 48 | ✅ 557 | ✅ 56 | ✅ 40 | ✅ 92 | ✅ | ✅ 45 |
+| [python-paseto](https://github.com/purificant/python-paseto) | v2 v4 | ✅ 18 | ✅ 350 | ✅ 24 | ❌ 0/2 | ✅ 32 | – | ❌ 0/6 |
+| [instructure/paseto](https://github.com/instructure/paseto) | v1 v2 | ✅ 16 | ✅ 264 | ✅ 24 | – | ✅ 24 | – | – |
+| [brycx/pasetors](https://github.com/brycx/pasetors) | v2 v3.public v4 | ✅ 23 | ✅ 422 | ✅ 27 | ✅ 2 | ✅ 42 | ✅ | ✅ 24 |
+| [rusty-paseto](https://github.com/rrrodzilla/rusty_paseto) | v1 v2 v3 v4 | ✅ 36 | ✅ 585 | ✅ 48 | ✅ 4 | ✅ 64 | ❌ | ✅ 14 |
+| [dustinsoftware/paseto.net](https://github.com/dustinsoftware/paseto.net) | v2 | ✅ 8 | ✅ 176 | ✅ 12 | – | ✅ 12 | – | – |
+| [daviddesmet/paseto-dotnet](https://github.com/daviddesmet/paseto-dotnet) | v1 v2 v3 v4 | ✅ 36 | ✅ 585 | ✅ 48 | ⚠️ 2/4 | ✅ 64 | ❌ | ✅ 36 |
+| [scottbrady91/IdentityModel](https://github.com/scottbrady91/IdentityModel) | v1.public v2.public | ✅ 8 | ✅ 136 | ✅ 6 | – | ✅ 12 | – | – |
+| [panva/paseto](https://github.com/panva/paseto) | v1 v2.public v3 v4.public | ✅ 27 | ✅ 416 | ✅ 30 | ✅ 2 | ✅ 48 | ✅ | ✅ 30 |
+| [paseto.js](https://github.com/sjudson/paseto.js) | v1 v2 | ⚠️ 12/16 | ✅ 264 | ✅ 24 | – | ✅ 24 | – | – |
+| [JPaseto](https://github.com/paseto-toolkit/jpaseto) | v1 v2 | ✅ 16 | ✅ 264 | ✅ 24 | – | ✅ 24 | – | – |
+| [nbaars/paseto4j](https://github.com/nbaars/paseto4j) | v1 v2 v3 v4 | ✅ 36 | ✅ 585 | ✅ 48 | ✅ 4 | ✅ 64 | ❌ | ✅ 18 |
+| [atholbro/paseto](https://github.com/atholbro/paseto) | v1 v2 v3 v4 | ✅ 36 | ✅ 585 | ✅ 48 | ✅ 4 | ✅ 64 | ❌ | – |
+| [o1egl/paseto](https://github.com/o1egl/paseto) | v1 v2 | ✅ 16 | ✅ 264 | ✅ 24 | – | ✅ 24 | – | – |
+| [vk-rv/pvx](https://github.com/vk-rv/pvx) | v2 v3.local v4 | ✅ 23 | ✅ 425 | ✅ 33 | ⚠️ 2/4 | ✅ 42 | – | – |
+| [lib/paseto](https://godoc.org/github.com/shuLhan/share/lib/paseto) | v2 | ✅ 8 | ✅ 176 | ✅ 12 | – | ✅ 12 | – | – |
+| [authenticvision/libpaseto](https://github.com/authenticvision/libpaseto) | v2 | ✅ 8 | ✅ 176 | ✅ 12 | – | ✅ 12 | – | – |
+| [mguymon/paseto.rb](https://github.com/mguymon/paseto.rb) | v2 | ✅ 8 | ✅ 176 | ✅ 12 | – | ✅ 12 | – | – |
+| [Ianleeclark/Paseto](https://github.com/Ianleeclark/Paseto) | v1 v2 | ✅ 16 | ✅ 264 | ✅ 24 | – | ✅ 24 | – | – |
+| [peter-evans/paseto-lua](https://github.com/peter-evans/paseto-lua) | v2 | ✅ 8 | ✅ 176 | ✅ 12 | – | ✅ 12 | – | – |
+| [PySETO](https://github.com/dajiaji/pyseto) | v1 v2 v3 v4 | ✅ 36 | ✅ 585 | ✅ 48 | ❌ 0/4 | ✅ 64 | ❌ | ✅ 36 |
+| [go-paseto](https://github.com/aidantwoods/go-paseto) | v2 v3 v4 | ✅ 28 | ✅ 497 | ✅ 36 | ✅ 4 | ✅ 52 | ❌ | – |
+| [bannable/paseto](https://github.com/bannable/paseto) | v3 v4 | ⚠️ 18/20 | ⚠️ 292/321 | ✅ 24 | ✅ 4 | ✅ 40 | ❌ | ✅ 18 |
+| [paseto-ts](https://github.com/auth70/paseto-ts) | v4 | ✅ 10 | ✅ 174 | ✅ 12 | ❌ 0/2 | ✅ 20 | – | – |
+| [paseto-wasm](https://github.com/achmadk/paseto-wasm) | v3 v4 | ⚠️ 18/20 | ✅ 321 | ✅ 24 | ✅ 4 | ✅ 40 | ❌ | ⚠️ 12/18 |
+| [paseto-kit](https://github.com/Elalitareq/paseto-kit) | v3 v4 | ✅ 20 | ✅ 321 | ✅ 24 | ✅ 4 | ✅ 40 | ❌ | ✅ 18 |
+| [fast-paseto](https://github.com/CodingCogs-OSS/Fast-Paseto) | v2 v3 v4 | ✅ 28 | ✅ 497 | ✅ 36 | ✅ 4 | ✅ 52 | ❌ | ⚠️ 6/9 |
+| [paseto.io sandbox](https://paseto.io/demo) | v3 v4 v5 v6 | ✅ 40 | ✅ 381 | ✅ 44 | ✅ 40 | ✅ 80 | ❌ | ✅ 24 |
 
-| Library | Language | Tested | v1.local | v1.public | v2.local | v2.public | v3.local | v3.public | v4.local | v4.public | paserk |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [paragonie/paseto](https://github.com/paragonie/paseto) | PHP | paragonie/paseto and paragonie/paserk (Packagist) v4.0.3 | 🚫 | 🚫 | 🚫 | 🚫 | ✅ | ✅ | ✅ | ✅ | ✅ |
-| [pypaseto](https://github.com/rlittlefield/pypaseto) | Python | paseto (PyPI) 3.3.0 |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| [python-paseto](https://github.com/purificant/python-paseto) | Python | python-paseto (PyPI) 0.5.2 |  |  | ✅ | ✅ |  |  | ⚠️ | ✅ | ❌ |
-| [swift-paseto](https://github.com/aidantwoods/swift-paseto) | Swift |  | · |  | · | · | · | · | · | · |  |
-| [instructure/paseto](https://github.com/instructure/paseto) | Rust | paseto (crates.io) 2.0.2+1.0.3 | ✅ | ✅ | ✅ | ✅ |  |  |  |  |  |
-| [brycx/pasetors](https://github.com/brycx/pasetors) | Rust | pasetors (crates.io) 0.8.1 |  |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
-| [rusty-paseto](https://github.com/rrrodzilla/rusty_paseto) | Rust | rusty_paseto (crates.io) 0.10.1 | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ✅ | ✅ | ✅ |
-| [dustinsoftware/paseto.net](https://github.com/dustinsoftware/paseto.net) | .NET Standard | Paseto (NuGet) 1.1.2 |  |  | ✅ | ✅ |  |  |  |  |  |
-| [daviddesmet/paseto-dotnet](https://github.com/daviddesmet/paseto-dotnet) | .NET | Paseto.Core (NuGet) 1.6.2 | ✅ | ✅ | ✅ | ✅ | ⚠️ | ⚠️ | ⚠️ | ✅ | ✅ |
-| [scottbrady91/IdentityModel](https://github.com/scottbrady91/IdentityModel) | .NET | ScottBrady.IdentityModel.Tokens.Paseto (NuGet) 3.1.1 |  | ✅ |  | ✅ |  |  |  |  |  |
-| [panva/paseto](https://github.com/panva/paseto) | JavaScript | paseto (npm) 4.0.1 | ✅ | ✅ |  | ✅ | ✅ | ✅ |  | ✅ | ✅ |
-| [paseto.js](https://github.com/sjudson/paseto.js) | JavaScript | paseto.js (npm) 0.1.7 | ✅ | ❌ | ✅ | ✅ |  |  |  |  |  |
-| [JPaseto](https://github.com/paseto-toolkit/jpaseto) | Java | dev.paseto:jpaseto (Maven) 0.7.0 | ✅ | ✅ | ✅ | ✅ |  |  |  |  |  |
-| [nbaars/paseto4j](https://github.com/nbaars/paseto4j) | Java | io.github.nbaars:paseto4j (Maven) 2026.2 | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ✅ | ✅ | ✅ |
-| [atholbro/paseto](https://github.com/atholbro/paseto) | Kotlin | net.aholbrook.paseto:paseto (Maven) 0.9.0 | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ✅ | ✅ |  |
-| [o1egl/paseto](https://github.com/o1egl/paseto) | Go | github.com/o1egl/paseto v1.0.0 | ✅ | ✅ | ✅ | ✅ |  |  |  |  |  |
-| [vk-rv/pvx](https://github.com/vk-rv/pvx) | Go | github.com/vk-rv/pvx v0.0.0-20210912195928-ac00bc32f6e7 |  |  | ✅ | ✅ | ⚠️ |  | ⚠️ | ✅ |  |
-| [lib/paseto](https://godoc.org/github.com/shuLhan/share/lib/paseto) | Go | github.com/shuLhan/share v0.53.1 |  |  | ✅ | ✅ |  |  |  |  |  |
-| [authenticvision/libpaseto](https://github.com/authenticvision/libpaseto) | C | github.com/authenticvision/libpaseto c447292 |  |  | ✅ | ✅ |  |  |  |  |  |
-| [mguymon/paseto.rb](https://github.com/mguymon/paseto.rb) | Ruby | paseto (RubyGems) 0.4.1 |  |  | ✅ | ✅ |  |  |  |  |  |
-| [Ianleeclark/Paseto](https://github.com/Ianleeclark/Paseto) | Elixir | paseto (Hex) 1.5.0 | ✅ | ✅ | ✅ | ✅ |  |  |  |  |  |
-| [peter-evans/paseto-lua](https://github.com/peter-evans/paseto-lua) | Lua | paseto (LuaRocks) 0.4.0 |  |  | ✅ | ✅ |  |  |  |  |  |
-| [PySETO](https://github.com/dajiaji/pyseto) | Python | pyseto (PyPI) 1.10.0 | ✅ | ✅ | ✅ | ✅ | ⚠️ | ⚠️ | ⚠️ | ✅ | ✅ |
-| [go-paseto](https://github.com/aidantwoods/go-paseto) | Go | aidanwoods.dev/go-paseto v1.6.0 |  |  | ✅ | ✅ | ✅ | ⚠️ | ✅ | ✅ |  |
-| [bannable/paseto](https://github.com/bannable/paseto) | Ruby | ruby-paseto (RubyGems) 0.2.0 |  |  |  |  | ✅ | ⚠️ | ✅ | ⚠️ | ✅ |
-| [paseto-ts](https://github.com/auth70/paseto-ts) | TypeScript | paseto-ts (npm) 2.0.8 |  |  |  |  |  |  | ⚠️ | ✅ | ❔ |
-| [paseto-haskell](https://github.com/intricate/paseto-haskell) | Haskell |  |  |  |  |  | · | · | · | · |  |
-| [paseto_dart](https://github.com/nogipx/paseto_dart) | Dart |  |  |  |  |  |  |  | · | · | · |
-| [paseto-wasm](https://github.com/achmadk/paseto-wasm) | TypeScript | paseto-wasm (npm) 2.0.1 |  |  |  |  | ✅ | ⚠️ | ✅ | ✅ | ⚠️ |
-| [paseto-kit](https://github.com/Elalitareq/paseto-kit) | TypeScript | paseto-kit (npm) 0.2.1 |  |  |  |  | ✅ | ⚠️ | ✅ | ✅ | ✅ |
-| [Gaseto](https://github.com/atomfinger/gaseto) | Gleam |  |  |  |  |  | · | · | · | · |  |
-| [fast-paseto](https://github.com/CodingCogs-OSS/Fast-Paseto) | Python | fast-paseto (PyPI) 1.0.0 |  |  | ✅ | ✅ | ✅ | ⚠️ | ✅ | ✅ | ⚠️ |
+* **Creates tokens**: others read its tokens with the right contents
+* **Reads tokens**: it reads the other libraries' tokens
+* **Official vectors**: it reads the official tokens
+* **Rejects malformed**: it rejects the official tokens that must fail
+* **Rejects forged**: it rejects tokens with changed contents or the wrong key
+* **Signs low S**: its v3.public signatures always have a low S, as the reference implementation requires
+* **PASERK**: it reads and writes keys and key IDs correctly
 
-➕ means it isn't listed on paseto.io, but the library has it. Blank means neither.
+Not tested yet: [swift-paseto](https://github.com/aidantwoods/swift-paseto), [paseto-haskell](https://github.com/intricate/paseto-haskell), [paseto_dart](https://github.com/nogipx/paseto_dart), [Gaseto](https://github.com/atomfinger/gaseto).
+
+## By version
+
+✅ works, ⚠️ works with problems, ❌ doesn't interoperate, 🚫 is listed on paseto.io but isn't in the
+current release, ❔ has nothing to check it against, · isn't tested yet. ➕ means that paseto.io doesn't
+list it, but the library has it. Blank means neither.
+
+| Library | Language | Tested | v1.local | v1.public | v2.local | v2.public | v3.local | v3.public | v4.local | v4.public | v5.local | v5.public | v6.local | v6.public | paserk |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [paragonie/paseto](https://github.com/paragonie/paseto) | PHP | paragonie/paseto and paragonie/paserk (Packagist) v4.0.3 | 🚫 | 🚫 | 🚫 | 🚫 | ✅ | ✅ | ✅ | ✅ | ➕ | ➕ | ➕ | ➕ | ✅ |
+| [pypaseto](https://github.com/rlittlefield/pypaseto) | Python | paseto (PyPI) 3.3.0 |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ➕ | ➕ | ➕ | ➕ | ✅ |
+| [python-paseto](https://github.com/purificant/python-paseto) | Python | python-paseto (PyPI) 0.5.2 |  |  | ✅ | ✅ |  |  | ⚠️ | ✅ |  |  |  |  | ❌ |
+| [swift-paseto](https://github.com/aidantwoods/swift-paseto) | Swift |  | · |  | · | · | · | · | · | · |  |  |  |  |  |
+| [instructure/paseto](https://github.com/instructure/paseto) | Rust | paseto (crates.io) 2.0.2+1.0.3 | ✅ | ✅ | ✅ | ✅ |  |  |  |  |  |  |  |  |  |
+| [brycx/pasetors](https://github.com/brycx/pasetors) | Rust | pasetors (crates.io) 0.8.1 |  |  | ✅ | ✅ |  | ✅ | ✅ | ✅ |  |  |  |  | ✅ |
+| [rusty-paseto](https://github.com/rrrodzilla/rusty_paseto) | Rust | rusty_paseto (crates.io) 0.10.1 | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ✅ | ✅ |  |  |  |  | ✅ |
+| [dustinsoftware/paseto.net](https://github.com/dustinsoftware/paseto.net) | .NET Standard | Paseto (NuGet) 1.1.2 |  |  | ✅ | ✅ |  |  |  |  |  |  |  |  |  |
+| [daviddesmet/paseto-dotnet](https://github.com/daviddesmet/paseto-dotnet) | .NET | Paseto.Core (NuGet) 1.6.2 | ✅ | ✅ | ✅ | ✅ | ⚠️ | ⚠️ | ⚠️ | ✅ |  |  |  |  | ✅ |
+| [scottbrady91/IdentityModel](https://github.com/scottbrady91/IdentityModel) | .NET | ScottBrady.IdentityModel.Tokens.Paseto (NuGet) 3.1.1 |  | ✅ |  | ✅ |  |  |  |  |  |  |  |  |  |
+| [panva/paseto](https://github.com/panva/paseto) | JavaScript | paseto (npm) 4.0.1 | ✅ | ✅ |  | ✅ | ✅ | ✅ |  | ✅ |  |  |  |  | ✅ |
+| [paseto.js](https://github.com/sjudson/paseto.js) | JavaScript | paseto.js (npm) 0.1.7 | ✅ | ❌ | ✅ | ✅ |  |  |  |  |  |  |  |  |  |
+| [JPaseto](https://github.com/paseto-toolkit/jpaseto) | Java | dev.paseto:jpaseto (Maven) 0.7.0 | ✅ | ✅ | ✅ | ✅ |  |  |  |  |  |  |  |  |  |
+| [nbaars/paseto4j](https://github.com/nbaars/paseto4j) | Java | io.github.nbaars:paseto4j (Maven) 2026.2 | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ✅ | ✅ |  |  |  |  | ✅ |
+| [atholbro/paseto](https://github.com/atholbro/paseto) | Kotlin | net.aholbrook.paseto:paseto (Maven) 0.9.0 | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ✅ | ✅ |  |  |  |  |  |
+| [o1egl/paseto](https://github.com/o1egl/paseto) | Go | github.com/o1egl/paseto v1.0.0 | ✅ | ✅ | ✅ | ✅ |  |  |  |  |  |  |  |  |  |
+| [vk-rv/pvx](https://github.com/vk-rv/pvx) | Go | github.com/vk-rv/pvx v0.0.0-20210912195928-ac00bc32f6e7 |  |  | ✅ | ✅ | ⚠️ |  | ⚠️ | ✅ |  |  |  |  |  |
+| [lib/paseto](https://godoc.org/github.com/shuLhan/share/lib/paseto) | Go | github.com/shuLhan/share v0.53.1 |  |  | ✅ | ✅ |  |  |  |  |  |  |  |  |  |
+| [authenticvision/libpaseto](https://github.com/authenticvision/libpaseto) | C | github.com/authenticvision/libpaseto c447292 |  |  | ✅ | ✅ |  |  |  |  |  |  |  |  |  |
+| [mguymon/paseto.rb](https://github.com/mguymon/paseto.rb) | Ruby | paseto (RubyGems) 0.4.1 |  |  | ✅ | ✅ |  |  |  |  |  |  |  |  |  |
+| [Ianleeclark/Paseto](https://github.com/Ianleeclark/Paseto) | Elixir | paseto (Hex) 1.5.0 | ✅ | ✅ | ✅ | ✅ |  |  |  |  |  |  |  |  |  |
+| [peter-evans/paseto-lua](https://github.com/peter-evans/paseto-lua) | Lua | paseto (LuaRocks) 0.4.0 |  |  | ✅ | ✅ |  |  |  |  |  |  |  |  |  |
+| [PySETO](https://github.com/dajiaji/pyseto) | Python | pyseto (PyPI) 1.10.0 | ✅ | ✅ | ✅ | ✅ | ⚠️ | ⚠️ | ⚠️ | ✅ |  |  |  |  | ✅ |
+| [go-paseto](https://github.com/aidantwoods/go-paseto) | Go | aidanwoods.dev/go-paseto v1.6.0 |  |  | ✅ | ✅ | ✅ | ⚠️ | ✅ | ✅ |  |  |  |  |  |
+| [bannable/paseto](https://github.com/bannable/paseto) | Ruby | ruby-paseto (RubyGems) 0.2.0 |  |  |  |  | ✅ | ⚠️ | ✅ | ⚠️ |  |  |  |  | ✅ |
+| [paseto-ts](https://github.com/auth70/paseto-ts) | TypeScript | paseto-ts (npm) 2.0.8 |  |  |  |  |  |  | ⚠️ | ✅ |  |  |  |  | ❔ |
+| [paseto-haskell](https://github.com/intricate/paseto-haskell) | Haskell |  |  |  |  |  | · | · | · | · |  |  |  |  |  |
+| [paseto_dart](https://github.com/nogipx/paseto_dart) | Dart |  |  |  |  |  |  |  | · | · |  |  |  |  | · |
+| [paseto-wasm](https://github.com/achmadk/paseto-wasm) | TypeScript | paseto-wasm (npm) 2.0.1 |  |  |  |  | ✅ | ⚠️ | ✅ | ✅ |  |  |  |  | ⚠️ |
+| [paseto-kit](https://github.com/Elalitareq/paseto-kit) | TypeScript | paseto-kit (npm) 0.2.1 |  |  |  |  | ✅ | ⚠️ | ✅ | ✅ |  |  |  |  | ✅ |
+| [Gaseto](https://github.com/atomfinger/gaseto) | Gleam |  |  |  |  |  | · | · | · | · |  |  |  |  |  |
+| [fast-paseto](https://github.com/CodingCogs-OSS/Fast-Paseto) | Python | fast-paseto (PyPI) 1.0.0 |  |  | ✅ | ✅ | ✅ | ⚠️ | ✅ | ✅ |  |  |  |  | ⚠️ |
+| [paseto.io sandbox](https://paseto.io/demo) | JavaScript | github.com/paragonie/paseto-io 909b5fe |  |  |  |  | ➕ | ➕⚠️ | ➕ | ➕ | ➕ | ➕ | ➕ | ➕ | ➕ |
 
 ## Problems
 
@@ -62,6 +102,11 @@ Run on 2026-12-17, against `paragonie/paseto-io@909b5fee3db5aaad854cadcb991d0247
   * Removed in 3.0
 * **v2.public** (absent)
   * Removed in 3.0
+
+### pypaseto (paseto (PyPI) 3.3.0)
+
+Its v5 and v6 support is marked experimental.
+
 
 ### python-paseto (python-paseto (PyPI) 0.5.2)
 
@@ -149,11 +194,11 @@ It doesn't load in plain Ruby, because it uses `Singleton` without requiring it.
 
 * **v3.public** (partly)
   * can't create claims: Paseto::ParseError: invalid message encoding, must be UTF-8
-  * can't read claims tokens from atholbro-paseto, fast-paseto, go-paseto, panva-paseto, paseto-kit, paseto-php, paseto-wasm, paseto4j, pasetors, pypaseto, pyseto, rusty-paseto: Paseto::ParseError: invalid payload encoding
+  * can't read claims tokens from atholbro-paseto, fast-paseto, go-paseto, panva-paseto, paseto-io-sandbox, paseto-kit, paseto-php, paseto-wasm, paseto4j, pasetors, pypaseto, pyseto, rusty-paseto: Paseto::ParseError: invalid payload encoding
   * sometimes signs with a high S, which the reference implementation rejects
 * **v4.public** (partly)
   * can't create claims: Encoding::CompatibilityError: incompatible character encodings: ASCII-8BIT and UTF-8
-  * can't read claims tokens from atholbro-paseto, fast-paseto, go-paseto, panva-paseto, paseto-kit, paseto-php, paseto-ts, paseto-wasm, paseto4j, pasetors, pvx, pypaseto, pyseto, python-paseto, rusty-paseto: Paseto::ParseError: invalid payload encoding
+  * can't read claims tokens from atholbro-paseto, fast-paseto, go-paseto, panva-paseto, paseto-io-sandbox, paseto-kit, paseto-php, paseto-ts, paseto-wasm, paseto4j, pasetors, pvx, pypaseto, pyseto, python-paseto, rusty-paseto: Paseto::ParseError: invalid payload encoding
 
 ### paseto-ts (paseto-ts (npm) 2.0.8)
 
@@ -191,6 +236,13 @@ It doesn't load in plain Ruby, because it uses `Singleton` without requiring it.
   * writing k4.sid gives k4.sid.iXmwzY2tVykUHqCpFrqSmMH8p7oWXXfYj6OeB6MXJns, not k4.sid.V6Pdzut92LmyTTXDCH1pMCcitXKiWu9FkhWeIBQOMAxi
   * writing k4.pid gives k4.pid.auHhladyIz9q3xn7aoDYpkreSlVzBvKft5dorku\_hj4, not k4.pid.X9soOdgTHYP4HUWiZLPi09aFEU3t0oVUGWJZdZ0atSpg
 
+### paseto.io sandbox (github.com/paragonie/paseto-io 909b5fe)
+
+The code behind the demo page, which isn't a library.
+
+* **v3.public** (partly, not listed)
+  * sometimes signs with a high S, which the reference implementation rejects
+
 ## Low S and high S in v3.public
 
 Every ECDSA signature has two forms, one with a low S and one with a high S. The reference
@@ -217,6 +269,7 @@ since some developers can't control how strict their ECDSA library is.
 | paseto-wasm | ✅ yes | yes | ⚠️ low and high |
 | paseto-kit | ✅ yes | yes | ⚠️ low and high |
 | fast-paseto | ✅ yes | yes | ⚠️ low and high |
+| paseto-io-sandbox | ✅ yes | yes | ⚠️ low and high |
 
 ## Who reads whose tokens
 
@@ -324,92 +377,140 @@ Rows create and columns read. Each cell is how many kinds of token were read cor
 <details>
 <summary>v3.local</summary>
 
-| | paseto-php | pypaseto | rusty-paseto | paseto-dotnet | panva-paseto | paseto4j | atholbro-paseto | pvx | pyseto | go-paseto | ruby-paseto | paseto-wasm | paseto-kit | fast-paseto |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **paseto-php** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **pypaseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **rusty-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **paseto-dotnet** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **panva-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **paseto4j** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **atholbro-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **pvx** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **pyseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **go-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **ruby-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **paseto-wasm** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **paseto-kit** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **fast-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| | paseto-php | pypaseto | rusty-paseto | paseto-dotnet | panva-paseto | paseto4j | atholbro-paseto | pvx | pyseto | go-paseto | ruby-paseto | paseto-wasm | paseto-kit | fast-paseto | paseto-io-sandbox |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **paseto-php** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **pypaseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **rusty-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **paseto-dotnet** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **panva-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **paseto4j** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **atholbro-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **pvx** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **pyseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **go-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **ruby-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **paseto-wasm** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **paseto-kit** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **fast-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **paseto-io-sandbox** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
 
 </details>
 
 <details>
 <summary>v3.public</summary>
 
-| | paseto-php | pypaseto | pasetors | rusty-paseto | paseto-dotnet | panva-paseto | paseto4j | atholbro-paseto | pyseto | go-paseto | ruby-paseto | paseto-wasm | paseto-kit | fast-paseto |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **paseto-php** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 |
-| **pypaseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 |
-| **pasetors** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 |
-| **rusty-paseto** | low S only ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 |
-| **paseto-dotnet** | low S only ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **panva-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 |
-| **paseto4j** | low S only ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 |
-| **atholbro-paseto** | low S only ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 |
-| **pyseto** | low S only ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 |
-| **go-paseto** | low S only ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 |
-| **ruby-paseto** | low S only ⚠️ | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 |
-| **paseto-wasm** | low S only ⚠️ | 3/5 ⚠️ | 3/5 ⚠️ | 5/5 | 3/5 ⚠️ | 3/5 ⚠️ | 3/5 ⚠️ | 3/5 ⚠️ | 3/5 ⚠️ | 3/5 ⚠️ | 2/5 ⚠️ | 5/5 | 3/5 ⚠️ | 3/5 ⚠️ |
-| **paseto-kit** | low S only ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 |
-| **fast-paseto** | low S only ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 |
+| | paseto-php | pypaseto | pasetors | rusty-paseto | paseto-dotnet | panva-paseto | paseto4j | atholbro-paseto | pyseto | go-paseto | ruby-paseto | paseto-wasm | paseto-kit | fast-paseto | paseto-io-sandbox |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **paseto-php** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
+| **pypaseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
+| **pasetors** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
+| **rusty-paseto** | low S only ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
+| **paseto-dotnet** | low S only ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **panva-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
+| **paseto4j** | low S only ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
+| **atholbro-paseto** | low S only ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
+| **pyseto** | low S only ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
+| **go-paseto** | low S only ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
+| **ruby-paseto** | low S only ⚠️ | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 |
+| **paseto-wasm** | low S only ⚠️ | 3/5 ⚠️ | 3/5 ⚠️ | 5/5 | 3/5 ⚠️ | 3/5 ⚠️ | 3/5 ⚠️ | 3/5 ⚠️ | 3/5 ⚠️ | 3/5 ⚠️ | 2/5 ⚠️ | 5/5 | 3/5 ⚠️ | 3/5 ⚠️ | 3/5 ⚠️ |
+| **paseto-kit** | low S only ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
+| **fast-paseto** | low S only ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
+| **paseto-io-sandbox** | low S only ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
 
 </details>
 
 <details>
 <summary>v4.local</summary>
 
-| | paseto-php | pypaseto | python-paseto | pasetors | rusty-paseto | paseto-dotnet | paseto4j | atholbro-paseto | pvx | pyseto | go-paseto | ruby-paseto | paseto-ts | paseto-wasm | paseto-kit | fast-paseto |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **paseto-php** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **pypaseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **python-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **pasetors** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **rusty-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **paseto-dotnet** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **paseto4j** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **atholbro-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **pvx** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **pyseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **go-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **ruby-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **paseto-ts** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **paseto-wasm** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **paseto-kit** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **fast-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| | paseto-php | pypaseto | python-paseto | pasetors | rusty-paseto | paseto-dotnet | paseto4j | atholbro-paseto | pvx | pyseto | go-paseto | ruby-paseto | paseto-ts | paseto-wasm | paseto-kit | fast-paseto | paseto-io-sandbox |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **paseto-php** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **pypaseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **python-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **pasetors** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **rusty-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **paseto-dotnet** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **paseto4j** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **atholbro-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **pvx** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **pyseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **go-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **ruby-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **paseto-ts** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **paseto-wasm** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **paseto-kit** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **fast-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **paseto-io-sandbox** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
 
 </details>
 
 <details>
 <summary>v4.public</summary>
 
-| | paseto-php | pypaseto | python-paseto | pasetors | rusty-paseto | paseto-dotnet | panva-paseto | paseto4j | atholbro-paseto | pvx | pyseto | go-paseto | ruby-paseto | paseto-ts | paseto-wasm | paseto-kit | fast-paseto |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **paseto-php** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
-| **pypaseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
-| **python-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
-| **pasetors** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
-| **rusty-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
-| **paseto-dotnet** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
-| **panva-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
-| **paseto4j** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
-| **atholbro-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
-| **pvx** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
-| **pyseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
-| **go-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
-| **ruby-paseto** | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 |
-| **paseto-ts** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
-| **paseto-wasm** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
-| **paseto-kit** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
-| **fast-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 |
+| | paseto-php | pypaseto | python-paseto | pasetors | rusty-paseto | paseto-dotnet | panva-paseto | paseto4j | atholbro-paseto | pvx | pyseto | go-paseto | ruby-paseto | paseto-ts | paseto-wasm | paseto-kit | fast-paseto | paseto-io-sandbox |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **paseto-php** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **pypaseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **python-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **pasetors** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **rusty-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **paseto-dotnet** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **panva-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **paseto4j** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **atholbro-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **pvx** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **pyseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **go-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **ruby-paseto** | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 | 4/4 |
+| **paseto-ts** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **paseto-wasm** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **paseto-kit** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **fast-paseto** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+| **paseto-io-sandbox** | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 | 4/5 ⚠️ | 5/5 | 5/5 | 5/5 | 5/5 | 5/5 |
+
+</details>
+
+<details>
+<summary>v5.local</summary>
+
+| | paseto-php | pypaseto | paseto-io-sandbox |
+| --- | --- | --- | --- |
+| **paseto-php** | 5/5 | 5/5 | 5/5 |
+| **pypaseto** | 5/5 | 5/5 | 5/5 |
+| **paseto-io-sandbox** | 5/5 | 5/5 | 5/5 |
+
+</details>
+
+<details>
+<summary>v5.public</summary>
+
+| | paseto-php | pypaseto | paseto-io-sandbox |
+| --- | --- | --- | --- |
+| **paseto-php** | 5/5 | 5/5 | 5/5 |
+| **pypaseto** | 5/5 | 5/5 | 5/5 |
+| **paseto-io-sandbox** | 5/5 | 5/5 | 5/5 |
+
+</details>
+
+<details>
+<summary>v6.local</summary>
+
+| | paseto-php | pypaseto | paseto-io-sandbox |
+| --- | --- | --- | --- |
+| **paseto-php** | 5/5 | 5/5 | 5/5 |
+| **pypaseto** | 5/5 | 5/5 | 5/5 |
+| **paseto-io-sandbox** | 5/5 | 5/5 | 5/5 |
+
+</details>
+
+<details>
+<summary>v6.public</summary>
+
+| | paseto-php | pypaseto | paseto-io-sandbox |
+| --- | --- | --- | --- |
+| **paseto-php** | 5/5 | 5/5 | 5/5 |
+| **pypaseto** | 5/5 | 5/5 | 5/5 |
+| **paseto-io-sandbox** | 5/5 | 5/5 | 5/5 |
 
 </details>

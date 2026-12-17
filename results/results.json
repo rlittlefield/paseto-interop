@@ -41,36 +41,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -104,6 +104,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -264,6 +271,13 @@
               "text-footer": "only with a low S",
               "implicit": "only with a low S"
             },
+            "paseto-io-sandbox": {
+              "basic": "only with a low S",
+              "claims": "only with a low S",
+              "json-footer": "only with a low S",
+              "text-footer": "only with a low S",
+              "implicit": "only with a low S"
+            },
             "paseto-kit": {
               "basic": "only with a low S",
               "claims": "only with a low S",
@@ -355,36 +369,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             }
           },
@@ -411,6 +425,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -523,36 +544,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             }
           },
@@ -586,6 +607,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -689,6 +717,314 @@
             10
           ]
         },
+        "v5.local": {
+          "claimed": false,
+          "status": "works",
+          "problems": [],
+          "cases": {
+            "basic": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "claims": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "json-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "text-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "implicit": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            }
+          },
+          "pairs": {
+            "paseto-io-sandbox": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-php": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pypaseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            }
+          },
+          "vectors": [
+            5,
+            5
+          ],
+          "bad_vectors": [
+            9,
+            9
+          ],
+          "forgeries": [
+            10,
+            10
+          ]
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "works",
+          "problems": [],
+          "cases": {
+            "basic": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "claims": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "json-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "text-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "implicit": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            }
+          },
+          "pairs": {
+            "paseto-io-sandbox": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-php": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pypaseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            }
+          },
+          "vectors": [
+            5,
+            5
+          ],
+          "bad_vectors": [
+            9,
+            9
+          ],
+          "forgeries": [
+            10,
+            10
+          ]
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "works",
+          "problems": [],
+          "cases": {
+            "basic": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "claims": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "json-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "text-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "implicit": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            }
+          },
+          "pairs": {
+            "paseto-io-sandbox": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-php": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pypaseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            }
+          },
+          "vectors": [
+            5,
+            5
+          ],
+          "bad_vectors": [
+            9,
+            9
+          ],
+          "forgeries": [
+            10,
+            10
+          ]
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "works",
+          "problems": [],
+          "cases": {
+            "basic": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "claims": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "json-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "text-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "implicit": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            }
+          },
+          "pairs": {
+            "paseto-io-sandbox": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-php": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pypaseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            }
+          },
+          "vectors": [
+            5,
+            5
+          ],
+          "bad_vectors": [
+            9,
+            9
+          ],
+          "forgeries": [
+            10,
+            10
+          ]
+        },
         "paserk": {
           "claimed": true,
           "status": "works",
@@ -711,11 +1047,29 @@
             "reading k4.public",
             "writing k4.lid",
             "writing k4.sid",
-            "writing k4.pid"
+            "writing k4.pid",
+            "writing k5.local",
+            "reading k5.local",
+            "writing k5.secret",
+            "reading k5.secret",
+            "writing k5.public",
+            "reading k5.public",
+            "writing k5.lid",
+            "writing k5.sid",
+            "writing k5.pid",
+            "writing k6.local",
+            "reading k6.local",
+            "writing k6.secret",
+            "reading k6.secret",
+            "writing k6.public",
+            "reading k6.public",
+            "writing k6.lid",
+            "writing k6.sid",
+            "writing k6.pid"
           ],
           "correct": [
-            18,
-            18
+            36,
+            36
           ]
         }
       },
@@ -1111,36 +1465,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -1174,6 +1528,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -1265,36 +1626,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -1328,6 +1689,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -1425,36 +1793,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             }
           },
@@ -1481,6 +1849,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -1593,36 +1968,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             }
           },
@@ -1656,6 +2031,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -1759,6 +2141,314 @@
             10
           ]
         },
+        "v5.local": {
+          "claimed": false,
+          "status": "works",
+          "problems": [],
+          "cases": {
+            "basic": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "claims": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "json-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "text-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "implicit": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            }
+          },
+          "pairs": {
+            "paseto-io-sandbox": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-php": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pypaseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            }
+          },
+          "vectors": [
+            5,
+            5
+          ],
+          "bad_vectors": [
+            9,
+            9
+          ],
+          "forgeries": [
+            10,
+            10
+          ]
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "works",
+          "problems": [],
+          "cases": {
+            "basic": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "claims": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "json-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "text-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "implicit": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            }
+          },
+          "pairs": {
+            "paseto-io-sandbox": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-php": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pypaseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            }
+          },
+          "vectors": [
+            5,
+            5
+          ],
+          "bad_vectors": [
+            9,
+            9
+          ],
+          "forgeries": [
+            10,
+            10
+          ]
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "works",
+          "problems": [],
+          "cases": {
+            "basic": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "claims": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "json-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "text-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "implicit": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            }
+          },
+          "pairs": {
+            "paseto-io-sandbox": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-php": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pypaseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            }
+          },
+          "vectors": [
+            5,
+            5
+          ],
+          "bad_vectors": [
+            9,
+            9
+          ],
+          "forgeries": [
+            10,
+            10
+          ]
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "works",
+          "problems": [],
+          "cases": {
+            "basic": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "claims": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "json-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "text-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "implicit": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            }
+          },
+          "pairs": {
+            "paseto-io-sandbox": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-php": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pypaseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            }
+          },
+          "vectors": [
+            5,
+            5
+          ],
+          "bad_vectors": [
+            9,
+            9
+          ],
+          "forgeries": [
+            10,
+            10
+          ]
+        },
         "paserk": {
           "claimed": true,
           "status": "works",
@@ -1790,18 +2480,36 @@
             "reading k4.public",
             "writing k4.lid",
             "writing k4.sid",
-            "writing k4.pid"
+            "writing k4.pid",
+            "writing k5.local",
+            "reading k5.local",
+            "writing k5.secret",
+            "reading k5.secret",
+            "writing k5.public",
+            "reading k5.public",
+            "writing k5.lid",
+            "writing k5.sid",
+            "writing k5.pid",
+            "writing k6.local",
+            "reading k6.local",
+            "writing k6.secret",
+            "reading k6.secret",
+            "writing k6.public",
+            "reading k6.public",
+            "writing k6.lid",
+            "writing k6.sid",
+            "writing k6.pid"
           ],
           "correct": [
-            27,
-            27
+            45,
+            45
           ]
         }
       },
       "package": "paseto (PyPI)",
       "version": "3.3.0",
       "note": null,
-      "remark": null,
+      "remark": "Its v5 and v6 support is marked experimental.",
       "build_error": null,
       "adapter": "pypaseto"
     },
@@ -2203,36 +2911,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             }
           },
@@ -2259,6 +2967,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -2371,36 +3086,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             }
           },
@@ -2434,6 +3149,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -2537,6 +3259,26 @@
             10
           ]
         },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
         "paserk": {
           "claimed": true,
           "status": "broken",
@@ -2597,6 +3339,22 @@
         },
         "v4.public": {
           "claimed": true,
+          "status": "no adapter"
+        },
+        "v5.local": {
+          "claimed": false,
+          "status": "no adapter"
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "no adapter"
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "no adapter"
+        },
+        "v6.public": {
+          "claimed": false,
           "status": "no adapter"
         },
         "paserk": {
@@ -3228,6 +3986,26 @@
           "status": "absent",
           "problems": []
         },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
         "paserk": {
           "claimed": false,
           "status": "absent",
@@ -3631,36 +4409,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -3694,6 +4472,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -3791,36 +4576,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             }
           },
@@ -3847,6 +4632,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -3959,36 +4751,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             }
           },
@@ -4022,6 +4814,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -4124,6 +4923,26 @@
             10,
             10
           ]
+        },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
         },
         "paserk": {
           "claimed": true,
@@ -4779,36 +5598,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -4842,6 +5661,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -4935,36 +5761,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -4998,6 +5824,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -5096,36 +5929,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             }
           },
@@ -5152,6 +5985,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -5264,36 +6104,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             }
           },
@@ -5327,6 +6167,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -5429,6 +6276,26 @@
             10,
             10
           ]
+        },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
         },
         "paserk": {
           "claimed": true,
@@ -5856,6 +6723,26 @@
           "problems": []
         },
         "v4.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
           "claimed": false,
           "status": "absent",
           "problems": []
@@ -6486,36 +7373,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -6549,6 +7436,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -6642,36 +7536,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -6705,6 +7599,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -6805,36 +7706,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             }
           },
@@ -6861,6 +7762,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -6973,36 +7881,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             }
           },
@@ -7036,6 +7944,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -7138,6 +8053,26 @@
             10,
             10
           ]
+        },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
         },
         "paserk": {
           "claimed": true,
@@ -7533,6 +8468,26 @@
           "problems": []
         },
         "v4.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
           "claimed": false,
           "status": "absent",
           "problems": []
@@ -7991,36 +8946,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -8054,6 +9009,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -8145,36 +9107,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -8208,6 +9170,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -8310,36 +9279,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             }
           },
@@ -8373,6 +9342,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -8475,6 +9451,26 @@
             10,
             10
           ]
+        },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
         },
         "paserk": {
           "claimed": true,
@@ -9153,6 +10149,26 @@
           "status": "absent",
           "problems": []
         },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
         "paserk": {
           "claimed": false,
           "status": "absent",
@@ -9789,6 +10805,26 @@
           "status": "absent",
           "problems": []
         },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
         "paserk": {
           "claimed": false,
           "status": "absent",
@@ -10413,36 +11449,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -10476,6 +11512,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -10569,36 +11612,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -10632,6 +11675,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -10730,36 +11780,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             }
           },
@@ -10786,6 +11836,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -10898,36 +11955,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             }
           },
@@ -10961,6 +12018,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -11063,6 +12127,26 @@
             10,
             10
           ]
+        },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
         },
         "paserk": {
           "claimed": true,
@@ -11712,36 +12796,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -11775,6 +12859,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -11868,36 +12959,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -11931,6 +13022,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -12029,36 +13127,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             }
           },
@@ -12085,6 +13183,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -12197,36 +13302,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             }
           },
@@ -12260,6 +13365,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -12362,6 +13474,26 @@
             10,
             10
           ]
+        },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
         },
         "paserk": {
           "claimed": false,
@@ -12999,6 +14131,26 @@
           "status": "absent",
           "problems": []
         },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
         "paserk": {
           "claimed": false,
           "status": "absent",
@@ -13399,36 +14551,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -13462,6 +14614,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -13560,36 +14719,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             }
           },
@@ -13616,6 +14775,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -13728,36 +14894,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             }
           },
@@ -13791,6 +14957,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -13893,6 +15066,26 @@
             10,
             10
           ]
+        },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
         },
         "paserk": {
           "claimed": false,
@@ -14300,6 +15493,26 @@
           "problems": []
         },
         "v4.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
           "claimed": false,
           "status": "absent",
           "problems": []
@@ -14714,6 +15927,26 @@
           "status": "absent",
           "problems": []
         },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
         "paserk": {
           "claimed": false,
           "status": "absent",
@@ -15120,6 +16353,26 @@
           "problems": []
         },
         "v4.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
           "claimed": false,
           "status": "absent",
           "problems": []
@@ -15760,6 +17013,26 @@
           "status": "absent",
           "problems": []
         },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
         "paserk": {
           "claimed": false,
           "status": "absent",
@@ -16166,6 +17439,26 @@
           "problems": []
         },
         "v4.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
           "claimed": false,
           "status": "absent",
           "problems": []
@@ -16797,36 +18090,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -16860,6 +18153,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -16953,36 +18253,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -17016,6 +18316,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -17117,36 +18424,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             }
           },
@@ -17173,6 +18480,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -17285,36 +18599,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             }
           },
@@ -17348,6 +18662,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -17450,6 +18771,26 @@
             10,
             10
           ]
+        },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
         },
         "paserk": {
           "claimed": true,
@@ -17891,36 +19232,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -17954,6 +19295,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -18047,36 +19395,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -18110,6 +19458,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -18208,36 +19563,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             }
           },
@@ -18264,6 +19619,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -18376,36 +19738,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             }
           },
@@ -18439,6 +19801,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -18542,6 +19911,26 @@
             10
           ]
         },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
         "paserk": {
           "claimed": false,
           "status": "absent",
@@ -18588,36 +19977,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -18651,6 +20040,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -18739,43 +20135,43 @@
           "status": "partly",
           "problems": [
             "can't create claims: Paseto::ParseError: invalid message encoding, must be UTF-8",
-            "can't read claims tokens from atholbro-paseto, fast-paseto, go-paseto, panva-paseto, paseto-kit, paseto-php, paseto-wasm, paseto4j, pasetors, pypaseto, pyseto, rusty-paseto: Paseto::ParseError: invalid payload encoding",
+            "can't read claims tokens from atholbro-paseto, fast-paseto, go-paseto, panva-paseto, paseto-io-sandbox, paseto-kit, paseto-php, paseto-wasm, paseto4j, pasetors, pypaseto, pyseto, rusty-paseto: Paseto::ParseError: invalid payload encoding",
             "sometimes signs with a high S, which the reference implementation rejects"
           ],
           "cases": {
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": false,
               "reads": [
                 1,
-                13
+                14
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -18811,6 +20207,13 @@
             "paseto-dotnet": {
               "basic": true,
               "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
+              "basic": true,
+              "claims": "Paseto::ParseError: invalid payload encoding",
               "json-footer": true,
               "text-footer": true,
               "implicit": true
@@ -18907,36 +20310,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             }
           },
@@ -18963,6 +20366,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -19072,42 +20482,42 @@
           "status": "partly",
           "problems": [
             "can't create claims: Encoding::CompatibilityError: incompatible character encodings: ASCII-8BIT and UTF-8",
-            "can't read claims tokens from atholbro-paseto, fast-paseto, go-paseto, panva-paseto, paseto-kit, paseto-php, paseto-ts, paseto-wasm, paseto4j, pasetors, pvx, pypaseto, pyseto, python-paseto, rusty-paseto: Paseto::ParseError: invalid payload encoding"
+            "can't read claims tokens from atholbro-paseto, fast-paseto, go-paseto, panva-paseto, paseto-io-sandbox, paseto-kit, paseto-php, paseto-ts, paseto-wasm, paseto4j, pasetors, pvx, pypaseto, pyseto, python-paseto, rusty-paseto: Paseto::ParseError: invalid payload encoding"
           ],
           "cases": {
             "basic": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "claims": {
               "creates": false,
               "reads": [
                 1,
-                16
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             }
           },
@@ -19143,6 +20553,13 @@
             "paseto-dotnet": {
               "basic": true,
               "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
+              "basic": true,
+              "claims": "Paseto::ParseError: invalid payload encoding",
               "json-footer": true,
               "text-footer": true,
               "implicit": true
@@ -19244,6 +20661,26 @@
             10
           ]
         },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
         "paserk": {
           "claimed": true,
           "status": "works",
@@ -19327,36 +20764,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             }
           },
@@ -19383,6 +20820,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -19495,36 +20939,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             }
           },
@@ -19558,6 +21002,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -19661,6 +21112,26 @@
             10
           ]
         },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
         "paserk": {
           "claimed": true,
           "status": "unchecked",
@@ -19713,6 +21184,22 @@
           "claimed": true,
           "status": "no adapter"
         },
+        "v5.local": {
+          "claimed": false,
+          "status": "no adapter"
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "no adapter"
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "no adapter"
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "no adapter"
+        },
         "paserk": {
           "claimed": false,
           "status": "no adapter"
@@ -19756,6 +21243,22 @@
           "claimed": true,
           "status": "no adapter"
         },
+        "v5.local": {
+          "claimed": false,
+          "status": "no adapter"
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "no adapter"
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "no adapter"
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "no adapter"
+        },
         "paserk": {
           "claimed": true,
           "status": "no adapter"
@@ -19795,36 +21298,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -19858,6 +21361,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -19953,36 +21463,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "json-footer": {
               "creates": false,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "text-footer": {
               "creates": false,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -20016,6 +21526,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -20114,36 +21631,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             }
           },
@@ -20170,6 +21687,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -20282,36 +21806,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             }
           },
@@ -20345,6 +21869,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -20448,6 +21979,26 @@
             10
           ]
         },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
         "paserk": {
           "claimed": true,
           "status": "partly",
@@ -20519,36 +22070,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -20582,6 +22133,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -20675,36 +22233,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -20738,6 +22296,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -20836,36 +22401,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             }
           },
@@ -20892,6 +22457,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -21004,36 +22576,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             }
           },
@@ -21067,6 +22639,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -21170,6 +22749,26 @@
             10
           ]
         },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
         "paserk": {
           "claimed": true,
           "status": "works",
@@ -21242,6 +22841,22 @@
         },
         "v4.public": {
           "claimed": true,
+          "status": "no adapter"
+        },
+        "v5.local": {
+          "claimed": false,
+          "status": "no adapter"
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "no adapter"
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "no adapter"
+        },
+        "v6.public": {
+          "claimed": false,
           "status": "no adapter"
         },
         "paserk": {
@@ -21635,36 +23250,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -21698,6 +23313,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -21791,36 +23413,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                13,
-                13
+                14,
+                14
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                14,
-                14
+                15,
+                15
               ]
             }
           },
@@ -21854,6 +23476,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -21952,36 +23581,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             }
           },
@@ -22008,6 +23637,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -22120,36 +23756,36 @@
             "basic": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "claims": {
               "creates": true,
               "reads": [
-                16,
-                16
+                17,
+                17
               ]
             },
             "json-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "text-footer": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             },
             "implicit": {
               "creates": true,
               "reads": [
-                17,
-                17
+                18,
+                18
               ]
             }
           },
@@ -22183,6 +23819,13 @@
               "implicit": true
             },
             "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
               "basic": true,
               "claims": true,
               "json-footer": true,
@@ -22286,6 +23929,26 @@
             10
           ]
         },
+        "v5.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
         "paserk": {
           "claimed": true,
           "status": "partly",
@@ -22314,6 +23977,1069 @@
       "remark": null,
       "build_error": null,
       "adapter": "fast-paseto"
+    },
+    {
+      "library": "paseto.io sandbox",
+      "language": "JavaScript",
+      "url": "https://paseto.io/demo",
+      "features": {
+        "v1.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v1.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v2.local": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v2.public": {
+          "claimed": false,
+          "status": "absent",
+          "problems": []
+        },
+        "v3.local": {
+          "claimed": false,
+          "status": "works",
+          "problems": [],
+          "cases": {
+            "basic": {
+              "creates": true,
+              "reads": [
+                15,
+                15
+              ]
+            },
+            "claims": {
+              "creates": true,
+              "reads": [
+                15,
+                15
+              ]
+            },
+            "json-footer": {
+              "creates": true,
+              "reads": [
+                15,
+                15
+              ]
+            },
+            "text-footer": {
+              "creates": true,
+              "reads": [
+                15,
+                15
+              ]
+            },
+            "implicit": {
+              "creates": true,
+              "reads": [
+                15,
+                15
+              ]
+            }
+          },
+          "pairs": {
+            "atholbro-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "fast-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "go-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "panva-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-kit": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-php": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-wasm": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto4j": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pvx": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pypaseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pyseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "ruby-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "rusty-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            }
+          },
+          "vectors": [
+            9,
+            9
+          ],
+          "bad_vectors": [
+            2,
+            2
+          ],
+          "forgeries": [
+            10,
+            10
+          ]
+        },
+        "v3.public": {
+          "claimed": false,
+          "status": "partly",
+          "problems": [
+            "sometimes signs with a high S, which the reference implementation rejects"
+          ],
+          "cases": {
+            "basic": {
+              "creates": true,
+              "reads": [
+                15,
+                15
+              ]
+            },
+            "claims": {
+              "creates": true,
+              "reads": [
+                14,
+                14
+              ]
+            },
+            "json-footer": {
+              "creates": true,
+              "reads": [
+                14,
+                14
+              ]
+            },
+            "text-footer": {
+              "creates": true,
+              "reads": [
+                14,
+                14
+              ]
+            },
+            "implicit": {
+              "creates": true,
+              "reads": [
+                15,
+                15
+              ]
+            }
+          },
+          "pairs": {
+            "atholbro-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "fast-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "go-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "panva-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-kit": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-php": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-wasm": {
+              "basic": true,
+              "claims": true,
+              "json-footer": "Error: wrong key, or the token was changed",
+              "text-footer": "Error: wrong key, or the token was changed",
+              "implicit": true
+            },
+            "paseto4j": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pasetors": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pypaseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pyseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "ruby-paseto": {
+              "basic": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "rusty-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            }
+          },
+          "vectors": [
+            3,
+            3
+          ],
+          "bad_vectors": [
+            0,
+            0
+          ],
+          "forgeries": [
+            10,
+            10
+          ],
+          "s": {
+            "reads low S": true,
+            "reads high S": true,
+            "makes": [
+              "low",
+              "high"
+            ]
+          }
+        },
+        "v4.local": {
+          "claimed": false,
+          "status": "works",
+          "problems": [],
+          "cases": {
+            "basic": {
+              "creates": true,
+              "reads": [
+                17,
+                17
+              ]
+            },
+            "claims": {
+              "creates": true,
+              "reads": [
+                17,
+                17
+              ]
+            },
+            "json-footer": {
+              "creates": true,
+              "reads": [
+                17,
+                17
+              ]
+            },
+            "text-footer": {
+              "creates": true,
+              "reads": [
+                17,
+                17
+              ]
+            },
+            "implicit": {
+              "creates": true,
+              "reads": [
+                17,
+                17
+              ]
+            }
+          },
+          "pairs": {
+            "atholbro-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "fast-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "go-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-kit": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-php": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-ts": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-wasm": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto4j": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pasetors": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pvx": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pypaseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pyseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "python-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "ruby-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "rusty-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            }
+          },
+          "vectors": [
+            9,
+            9
+          ],
+          "bad_vectors": [
+            2,
+            2
+          ],
+          "forgeries": [
+            10,
+            10
+          ]
+        },
+        "v4.public": {
+          "claimed": false,
+          "status": "works",
+          "problems": [],
+          "cases": {
+            "basic": {
+              "creates": true,
+              "reads": [
+                18,
+                18
+              ]
+            },
+            "claims": {
+              "creates": true,
+              "reads": [
+                17,
+                17
+              ]
+            },
+            "json-footer": {
+              "creates": true,
+              "reads": [
+                18,
+                18
+              ]
+            },
+            "text-footer": {
+              "creates": true,
+              "reads": [
+                18,
+                18
+              ]
+            },
+            "implicit": {
+              "creates": true,
+              "reads": [
+                18,
+                18
+              ]
+            }
+          },
+          "pairs": {
+            "atholbro-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "fast-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "go-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "panva-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-dotnet": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-io-sandbox": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-kit": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-php": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-ts": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-wasm": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto4j": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pasetors": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pvx": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pypaseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pyseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "python-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "ruby-paseto": {
+              "basic": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "rusty-paseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            }
+          },
+          "vectors": [
+            3,
+            3
+          ],
+          "bad_vectors": [
+            0,
+            0
+          ],
+          "forgeries": [
+            10,
+            10
+          ]
+        },
+        "v5.local": {
+          "claimed": false,
+          "status": "works",
+          "problems": [],
+          "cases": {
+            "basic": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "claims": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "json-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "text-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "implicit": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            }
+          },
+          "pairs": {
+            "paseto-io-sandbox": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-php": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pypaseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            }
+          },
+          "vectors": [
+            5,
+            5
+          ],
+          "bad_vectors": [
+            9,
+            9
+          ],
+          "forgeries": [
+            10,
+            10
+          ]
+        },
+        "v5.public": {
+          "claimed": false,
+          "status": "works",
+          "problems": [],
+          "cases": {
+            "basic": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "claims": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "json-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "text-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "implicit": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            }
+          },
+          "pairs": {
+            "paseto-io-sandbox": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-php": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pypaseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            }
+          },
+          "vectors": [
+            5,
+            5
+          ],
+          "bad_vectors": [
+            9,
+            9
+          ],
+          "forgeries": [
+            10,
+            10
+          ]
+        },
+        "v6.local": {
+          "claimed": false,
+          "status": "works",
+          "problems": [],
+          "cases": {
+            "basic": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "claims": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "json-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "text-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "implicit": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            }
+          },
+          "pairs": {
+            "paseto-io-sandbox": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-php": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pypaseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            }
+          },
+          "vectors": [
+            5,
+            5
+          ],
+          "bad_vectors": [
+            9,
+            9
+          ],
+          "forgeries": [
+            10,
+            10
+          ]
+        },
+        "v6.public": {
+          "claimed": false,
+          "status": "works",
+          "problems": [],
+          "cases": {
+            "basic": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "claims": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "json-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "text-footer": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            },
+            "implicit": {
+              "creates": true,
+              "reads": [
+                3,
+                3
+              ]
+            }
+          },
+          "pairs": {
+            "paseto-io-sandbox": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "paseto-php": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            },
+            "pypaseto": {
+              "basic": true,
+              "claims": true,
+              "json-footer": true,
+              "text-footer": true,
+              "implicit": true
+            }
+          },
+          "vectors": [
+            5,
+            5
+          ],
+          "bad_vectors": [
+            9,
+            9
+          ],
+          "forgeries": [
+            10,
+            10
+          ]
+        },
+        "paserk": {
+          "claimed": false,
+          "status": "works",
+          "problems": [],
+          "works": [
+            "writing k3.local",
+            "reading k3.local",
+            "writing k3.secret",
+            "reading k3.secret",
+            "writing k3.public",
+            "reading k3.public",
+            "writing k4.local",
+            "reading k4.local",
+            "writing k4.secret",
+            "reading k4.secret",
+            "writing k4.public",
+            "reading k4.public",
+            "writing k5.local",
+            "reading k5.local",
+            "writing k5.secret",
+            "reading k5.secret",
+            "writing k5.public",
+            "reading k5.public",
+            "writing k6.local",
+            "reading k6.local",
+            "writing k6.secret",
+            "reading k6.secret",
+            "writing k6.public",
+            "reading k6.public"
+          ],
+          "correct": [
+            24,
+            24
+          ]
+        }
+      },
+      "package": "github.com/paragonie/paseto-io",
+      "version": "909b5fe",
+      "note": null,
+      "remark": "The code behind the demo page, which isn't a library.",
+      "build_error": null,
+      "adapter": "paseto-io-sandbox"
     }
   ],
   "trusted": {
@@ -22398,6 +25124,7 @@
       "go-paseto",
       "panva-paseto",
       "paseto-dotnet",
+      "paseto-io-sandbox",
       "paseto-kit",
       "paseto-php",
       "paseto-wasm",
@@ -22414,6 +25141,7 @@
       "go-paseto",
       "panva-paseto",
       "paseto-dotnet",
+      "paseto-io-sandbox",
       "paseto-kit",
       "paseto-php",
       "paseto-wasm",
@@ -22429,6 +25157,7 @@
       "fast-paseto",
       "go-paseto",
       "paseto-dotnet",
+      "paseto-io-sandbox",
       "paseto-kit",
       "paseto-php",
       "paseto-ts",
@@ -22448,6 +25177,7 @@
       "go-paseto",
       "panva-paseto",
       "paseto-dotnet",
+      "paseto-io-sandbox",
       "paseto-kit",
       "paseto-php",
       "paseto-ts",
@@ -22460,6 +25190,26 @@
       "python-paseto",
       "ruby-paseto",
       "rusty-paseto"
+    ],
+    "v5.local": [
+      "paseto-io-sandbox",
+      "paseto-php",
+      "pypaseto"
+    ],
+    "v5.public": [
+      "paseto-io-sandbox",
+      "paseto-php",
+      "pypaseto"
+    ],
+    "v6.local": [
+      "paseto-io-sandbox",
+      "paseto-php",
+      "pypaseto"
+    ],
+    "v6.public": [
+      "paseto-io-sandbox",
+      "paseto-php",
+      "pypaseto"
     ]
   },
   "sources": {

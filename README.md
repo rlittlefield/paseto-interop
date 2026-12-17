@@ -3,8 +3,11 @@
 Checks that the PASETO libraries listed on [paseto.io](https://paseto.io) can read each other's
 tokens, and that each one does what paseto.io says it does.
 
-**The results are in [results/report.md](results/report.md)**, and in full in
-`results/results.json`.
+**The results are in [results/report.md](results/report.md)**, starting with a table of which kinds of
+test each library passed. They're in full in `results/results.json`.
+
+It covers v1 to v6. paseto.io doesn't list v5 and v6 yet, and the only ones here with those are
+paragonie/paseto, pypaseto and the code behind [paseto.io's own demo](https://paseto.io/demo).
 
 ## Running it
 
@@ -29,7 +32,7 @@ Each run downloads the current list of libraries and features from
 ones show up in the report by themselves, as not tested yet. Then, for every version and purpose:
 
 1. Each library **creates** tokens: plain claims, claims with nested and non-ASCII values, a JSON
-   footer, a text footer, and for v3 and v4 an implicit assertion.
+   footer, a text footer, and from v3 on an implicit assertion.
 2. Every other library **reads** them, and the contents must match. Each one also reads the
    [official test vectors](https://github.com/paseto-standard/test-vectors).
 3. Every library must **reject** tokens with an altered body, footer or implicit assertion, or the
