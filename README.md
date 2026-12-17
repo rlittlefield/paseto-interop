@@ -69,3 +69,11 @@ Versions are pinned in each adapter. To test a newer release, change the version
 the lockfile.
 
 The keys in `suite/keys.json` are only for these tests. `suite/make_keys.sh` made them.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+[MIT](LICENSE). The libraries it tests have their own licenses, and aren't included here.
