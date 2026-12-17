@@ -1,0 +1,42 @@
+name: Interop
+
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: Run only these adapters, such as pyseto,pvx (empty runs all of them)
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  interop:
+    runs-on: ubuntu-latest
+    container: ubuntu:26.04 # the same as the local VM
+    timeout-minutes: 90
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install the toolchains
+        run: bash vm/provision.sh
+      - name: Run the suite
+        env:
+          ONLY: ${{ inputs.only }}
+        run: python3 suite/run.py ${ONLY:+--only "$ONLY"}
+      - name: Show the report
+        if: ${{ !cancelled() }}
+        run: if [ -f results/report.md ]; then cat results/report.md >> "$GITHUB_STEP_SUMMARY"; fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: ${{ !cancelled() }}
+        with:
+          name: results
+          path: |
+            results/report.md
+            results/results.json
+            /opt/interop/build/*/build.log
+            /opt/interop/build/*/run.log

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the adapters, run every job, and write the results. Runs inside the VM."""
+"""Build the adapters, run every job, and write the results. Runs inside the VM, or on GitHub."""
 
 import argparse
 import base64
@@ -70,8 +70,8 @@ def fetch(url):
 def load_matrix(path):
     if path:
         return json.loads(pathlib.Path(path).read_text()), f"file {path}"
-    api = f"https://api.github.com/repos/{MATRIX_REPO}/commits/master"
-    commit = json.loads(fetch(api))["sha"]
+    remote = ["git", "ls-remote", "--exit-code", f"https://github.com/{MATRIX_REPO}", "refs/heads/master"]
+    commit = subprocess.run(remote, check=True, capture_output=True, text=True).stdout.split()[0]
     raw = f"https://raw.githubusercontent.com/{MATRIX_REPO}/{commit}/{MATRIX_PATH}"
     return json.loads(fetch(raw)), commit
 
@@ -451,6 +451,8 @@ def main():
     (folder / "results.json").write_text(json.dumps(results, indent=2, ensure_ascii=False) + "\n")
     (folder / "report.md").write_text(report.render(results))
     print(report.summary(results), flush=True)
+    if len(ready) < len(adapters):
+        raise SystemExit(1)  # what the tests find isn't a failure, but a broken build is
 
 
 if __name__ == "__main__":

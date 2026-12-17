@@ -58,7 +58,8 @@ if ! in_vm "cmp -s $HOME_IN_VM/project/vm/provision.sh $HOME_IN_VM/provisioned.s
   in_vm "bash $HOME_IN_VM/project/vm/provision.sh && cp $HOME_IN_VM/project/vm/provision.sh $HOME_IN_VM/provisioned.sh"
 fi
 
-in_vm "cd $HOME_IN_VM/project && python3 suite/run.py ${only:+--only $only}"
+status=0 # it fails if an adapter doesn't build, but still has results for the others
+in_vm "cd $HOME_IN_VM/project && python3 suite/run.py ${only:+--only $only}" || status=$?
 
 results=results
 if [ -n "$only" ]; then results=results/partial; fi
@@ -68,3 +69,4 @@ for file in report.md results.json; do
 done
 echo
 echo "Wrote $results/report.md and $results/results.json"
+exit $status

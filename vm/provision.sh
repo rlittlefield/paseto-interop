@@ -1,5 +1,5 @@
 #!/bin/bash
-# Installs the language toolchains. Runs as root inside the VM, once per change to this file.
+# Installs the language toolchains. Runs as root: inside the VM, once per change to this file, or on GitHub.
 set -euo pipefail
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -qq

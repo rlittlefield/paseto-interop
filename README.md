@@ -11,6 +11,15 @@ paragonie/paseto, pypaseto and the code behind [paseto.io's own demo](https://pa
 
 ## Running it
 
+### On GitHub
+
+Run the [Interop workflow](../../actions/workflows/interop.yml) by hand (Actions › Interop › Run
+workflow). It shows the report on the run's page, and has it as a download too. It doesn't change the
+results in this repository. The run only fails if something breaks, such as a library that
+doesn't build, and not because of what the tests find.
+
+### On a Mac
+
 ```
 ./run.sh
 ```
