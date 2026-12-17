@@ -1,0 +1,16 @@
+{
+  "library": "o1egl/paseto",
+  "package": "github.com/o1egl/paseto",
+  "run": [
+    "sh",
+    "-c",
+    "exec \"$OUT/adapter\""
+  ],
+  "features": [
+    "v1.local",
+    "v1.public",
+    "v2.local",
+    "v2.public"
+  ],
+  "remark": "With a `nil` footer it creates tokens with the footer `null`. These tests pass `\"\"` instead."
+}

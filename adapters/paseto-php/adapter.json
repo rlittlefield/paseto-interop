@@ -1,0 +1,22 @@
+{
+  "library": "paragonie/paseto",
+  "package": "paragonie/paseto and paragonie/paserk (Packagist)",
+  "run": [
+    "sh",
+    "-c",
+    "exec php adapter.php"
+  ],
+  "features": [
+    "v3.local",
+    "v3.public",
+    "v4.local",
+    "v4.public",
+    "paserk"
+  ],
+  "absent": {
+    "v1.local": "Removed in 3.0",
+    "v1.public": "Removed in 3.0",
+    "v2.local": "Removed in 3.0",
+    "v2.public": "Removed in 3.0"
+  }
+}

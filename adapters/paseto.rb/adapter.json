@@ -1,0 +1,13 @@
+{
+  "library": "mguymon/paseto.rb",
+  "package": "paseto (RubyGems)",
+  "run": [
+    "sh",
+    "-c",
+    "BUNDLE_GEMFILE=\"$OUT/Gemfile\" exec bundle exec ruby adapter.rb"
+  ],
+  "features": [
+    "v2.local",
+    "v2.public"
+  ]
+}

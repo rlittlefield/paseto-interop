@@ -1,0 +1,13 @@
+{
+  "library": "lib/paseto",
+  "package": "github.com/shuLhan/share",
+  "run": [
+    "sh",
+    "-c",
+    "exec \"$OUT/adapter\""
+  ],
+  "features": [
+    "v2.local",
+    "v2.public"
+  ]
+}

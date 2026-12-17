@@ -1,0 +1,18 @@
+{
+  "library": "panva/paseto",
+  "package": "paseto (npm)",
+  "run": [
+    "sh",
+    "-c",
+    "exec node \"$OUT/adapter.mjs\""
+  ],
+  "features": [
+    "v1.local",
+    "v1.public",
+    "v2.public",
+    "v3.local",
+    "v3.public",
+    "v4.public",
+    "paserk"
+  ]
+}

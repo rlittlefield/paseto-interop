@@ -1,0 +1,16 @@
+{
+  "library": "paseto-wasm",
+  "package": "paseto-wasm (npm)",
+  "run": [
+    "sh",
+    "-c",
+    "exec node \"$OUT/adapter.mjs\""
+  ],
+  "features": [
+    "v3.local",
+    "v3.public",
+    "v4.local",
+    "v4.public",
+    "paserk"
+  ]
+}

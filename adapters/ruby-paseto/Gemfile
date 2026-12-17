@@ -1,0 +1,4 @@
+source 'https://rubygems.org'
+
+gem 'rbnacl', '~> 7.1.1' # it needs this for v4
+gem 'ruby-paseto', '0.2.0'

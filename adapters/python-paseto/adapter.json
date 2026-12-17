@@ -1,0 +1,6 @@
+{
+  "library": "python-paseto",
+  "package": "python-paseto (PyPI)",
+  "run": ["sh", "-c", "PYTHONPATH=../_shared/python exec \"$OUT/venv/bin/python\" adapter.py"],
+  "features": ["v2.local", "v2.public", "v4.local", "v4.public", "paserk"]
+}

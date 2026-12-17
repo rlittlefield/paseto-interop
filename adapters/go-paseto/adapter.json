@@ -1,0 +1,17 @@
+{
+  "library": "go-paseto",
+  "package": "aidanwoods.dev/go-paseto",
+  "run": [
+    "sh",
+    "-c",
+    "exec \"$OUT/adapter\""
+  ],
+  "features": [
+    "v2.local",
+    "v2.public",
+    "v3.local",
+    "v3.public",
+    "v4.local",
+    "v4.public"
+  ]
+}

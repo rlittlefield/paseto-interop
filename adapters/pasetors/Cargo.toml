@@ -1,0 +1,8 @@
+[package]
+name = "adapter"
+version = "0.0.0"
+edition = "2021"
+
+[dependencies]
+harness = { path = "../_shared/rust" }
+pasetors = { version = "=0.8.1", features = ["v2", "v3", "v4", "paserk"] }

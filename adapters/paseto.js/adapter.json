@@ -1,0 +1,15 @@
+{
+  "library": "paseto.js",
+  "package": "paseto.js (npm)",
+  "run": [
+    "sh",
+    "-c",
+    "exec node \"$OUT/adapter.mjs\""
+  ],
+  "features": [
+    "v1.local",
+    "v1.public",
+    "v2.local",
+    "v2.public"
+  ]
+}

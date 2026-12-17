@@ -1,0 +1,1 @@
+fast-paseto==1.0.0

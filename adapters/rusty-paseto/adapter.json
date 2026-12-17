@@ -1,0 +1,20 @@
+{
+  "library": "rusty-paseto",
+  "package": "rusty_paseto (crates.io)",
+  "run": [
+    "python3",
+    "dispatch.py"
+  ],
+  "features": [
+    "v1.local",
+    "v1.public",
+    "v2.local",
+    "v2.public",
+    "v3.local",
+    "v3.public",
+    "v4.local",
+    "v4.public",
+    "paserk"
+  ],
+  "remark": "A build can have only one version of public tokens ([#48](https://github.com/rrrodzilla/rusty_paseto/issues/48)), so this is four builds."
+}

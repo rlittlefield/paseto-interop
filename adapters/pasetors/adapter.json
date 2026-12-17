@@ -1,0 +1,17 @@
+{
+  "library": "brycx/pasetors",
+  "package": "pasetors (crates.io)",
+  "run": [
+    "sh",
+    "-c",
+    "exec \"$OUT/target/release/adapter\""
+  ],
+  "features": [
+    "v2.local",
+    "v2.public",
+    "v3.public",
+    "v4.local",
+    "v4.public",
+    "paserk"
+  ]
+}

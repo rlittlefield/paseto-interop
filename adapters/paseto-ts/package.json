@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "paseto-ts": "2.0.8"
+  }
+}

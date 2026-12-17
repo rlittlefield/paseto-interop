@@ -1,0 +1,16 @@
+{
+  "library": "paseto-ts",
+  "package": "paseto-ts (npm)",
+  "run": [
+    "sh",
+    "-c",
+    "exec node \"$OUT/adapter.mjs\""
+  ],
+  "features": [
+    "v4.local",
+    "v4.public"
+  ],
+  "untestable": {
+    "paserk": "It takes and makes k4.local, k4.secret and k4.public keys, and these tokens were made with them. But it has no functions to convert them or make IDs, so there's nothing to compare."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "paseto-kit": "0.2.1"
+  }
+}

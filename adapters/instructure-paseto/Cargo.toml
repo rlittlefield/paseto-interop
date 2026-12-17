@@ -1,0 +1,9 @@
+[package]
+name = "adapter"
+version = "0.0.0"
+edition = "2021"
+
+[dependencies]
+harness = { path = "../_shared/rust" }
+paseto = "=2.0.2"
+ring = "0.16" # its functions take ring's key types

@@ -1,0 +1,6 @@
+{
+  "require": {
+    "paragonie/paseto": "4.0.3",
+    "paragonie/paserk": "3.0.1"
+  }
+}

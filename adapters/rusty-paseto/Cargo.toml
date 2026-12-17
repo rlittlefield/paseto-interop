@@ -1,0 +1,15 @@
+[package]
+name = "adapter"
+version = "0.0.0"
+edition = "2021"
+
+[dependencies]
+harness = { path = "../_shared/rust" }
+rusty_paseto = { version = "=0.10.1", default-features = false, features = ["core", "paserk"] }
+
+# A build can have only one version of public tokens, so there's a build for each.
+[features]
+v1 = ["rusty_paseto/v1_local", "rusty_paseto/v1_public_insecure"]
+v2 = ["rusty_paseto/v2_local", "rusty_paseto/v2_public"]
+v3 = ["rusty_paseto/v3_local", "rusty_paseto/v3_public"]
+v4 = ["rusty_paseto/v4_local", "rusty_paseto/v4_public"]

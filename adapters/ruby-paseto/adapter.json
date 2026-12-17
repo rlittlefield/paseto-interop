@@ -1,0 +1,17 @@
+{
+  "library": "bannable/paseto",
+  "package": "ruby-paseto (RubyGems)",
+  "run": [
+    "sh",
+    "-c",
+    "BUNDLE_GEMFILE=\"$OUT/Gemfile\" exec bundle exec ruby adapter.rb"
+  ],
+  "features": [
+    "v3.local",
+    "v3.public",
+    "v4.local",
+    "v4.public",
+    "paserk"
+  ],
+  "remark": "It doesn't load in plain Ruby, because it uses `Singleton` without requiring it. The adapter requires `singleton` first, as Rails apps do."
+}

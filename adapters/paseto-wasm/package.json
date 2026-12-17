@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "paseto-wasm": "2.0.1"
+  }
+}
