@@ -1,8 +1,14 @@
 """Decide, from the raw answers, what works.
 
-A token counts as good when most of the libraries that read it accept it with the right contents.
+paragonie/paseto is the reference implementation (its adapter.json says so), so a token counts as
+good when that accepts it with the right contents. It can't judge its own tokens, or v1 and v2,
+which it no longer has. Those count as good when most of the libraries that read them accept them.
 Only libraries that read all the official test vectors for that feature get a vote, as long as
 there are any. A library is never its own judge.
+
+Every ECDSA signature has a low S and a high S form, and the reference only accepts low S. Which one
+a library makes is usually up to chance, so that's judged on its own, from many signatures, and not
+by whether one token was accepted.
 """
 
 import base64
@@ -113,6 +119,8 @@ class Outcome:
                 and not self.read[name, job["id"]].get("unsupported")
             ]
             readers = [name for name in readers if name in self.trusted[job["feature"]]] or readers
+            if not has_high_s(job):
+                readers = [n for n in readers if self.adapters[n].get("reference")] or readers
             accepted = [n for n in readers if read_problem(job, self.read[n, job["id"]]) is None]
             key = job["producer"], job["feature"], job["case"]
             votes[key] = (len(accepted), len(readers))
@@ -189,8 +197,8 @@ def judge_tokens(outcome, name, feature):
             continue
         problem = read_problem(job, outcome.read[name, job["id"]])
         if needs_low_s and "high" in s_made(outcome, job["producer"]):
-            if problem is None or s_of(job["token"]) > P384_N // 2:
-                # That's one problem, listed once, and which tokens have a high S is up to chance.
+            if problem is None or has_high_s(job):
+                # That's the other library's problem, and is listed there.
                 pairs.setdefault(job["producer"], {})[job["case"]] = LOW_S_ONLY
                 continue
         pairs.setdefault(job["producer"], {})[job["case"]] = short(problem) if problem else True
@@ -241,6 +249,9 @@ def judge_tokens(outcome, name, feature):
 
     if s_result:
         counts["s"] = s_result
+        if "high" in s_result["makes"]:
+            often = "sometimes" if "low" in s_result["makes"] else "always"
+            problems.append(f"{often} signs with a high S, which the reference implementation rejects")
         problems += s_problems
 
     if not problems:
@@ -259,6 +270,10 @@ def s_of(token):
     return int.from_bytes(base64.urlsafe_b64decode(token.split(".")[2] + "===")[-48:], "big")
 
 
+def has_high_s(job):
+    return job["feature"] == "v3.public" and s_of(job["token"]) > P384_N // 2
+
+
 def s_made(outcome, name):
     """Which forms of S a library makes: low, high or both."""
     return {
@@ -269,14 +284,17 @@ def s_made(outcome, name):
 
 
 def judge_s(outcome, name):
-    """Whether a library reads low S and high S signatures, and how many of each it made."""
+    """Whether a library reads low S and high S signatures, and which it makes.
+
+    Reading high S isn't counted as a problem: the spec doesn't forbid it, and it breaks nothing.
+    """
     found, problems = {}, []
     for case in ("low S", "high S"):
         jobs = [job for job in outcome.s_forms if job["case"] == case]
         failed = [p for j in jobs if (p := read_problem(j, outcome.checked[name, j["id"]]))]
         found[f"reads {case}"] = not failed if jobs else None
-        if failed:
-            problems.append(f"rejects valid signatures with a {case}: {short(failed[0])}")
+        if failed and case == "low S":
+            problems.append(f"rejects signatures with a low S: {short(failed[0])}")
     found["makes"] = sorted(s_made(outcome, name), reverse=True)
     return found, problems
 

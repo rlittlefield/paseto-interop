@@ -4,8 +4,8 @@ Run on 2026-12-17, against `paragonie/paseto-io@909b5fee3db5aaad854cadcb991d0247
 
 **164** claims on paseto.io, **146** tested:
 
-* ✅ 125 work
-* ⚠️ 14 work, with problems
+* ✅ 118 work
+* ⚠️ 21 work, with problems
 * ❌ 2 don't interoperate
 * 🚫 4 aren't in the current release
 * ❔ 1 have nothing to check them against
@@ -15,21 +15,21 @@ Run on 2026-12-17, against `paragonie/paseto-io@909b5fee3db5aaad854cadcb991d0247
 
 | Library | Language | Tested | v1.local | v1.public | v2.local | v2.public | v3.local | v3.public | v4.local | v4.public | paserk |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [paragonie/paseto](https://github.com/paragonie/paseto) | PHP | paragonie/paseto and paragonie/paserk (Packagist) v4.0.3 | 🚫 | 🚫 | 🚫 | 🚫 | ✅ | ⚠️ | ✅ | ✅ | ✅ |
+| [paragonie/paseto](https://github.com/paragonie/paseto) | PHP | paragonie/paseto and paragonie/paserk (Packagist) v4.0.3 | 🚫 | 🚫 | 🚫 | 🚫 | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [pypaseto](https://github.com/rlittlefield/pypaseto) | Python | paseto (PyPI) 3.3.0 |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [python-paseto](https://github.com/purificant/python-paseto) | Python | python-paseto (PyPI) 0.5.2 |  |  | ✅ | ✅ |  |  | ⚠️ | ✅ | ❌ |
 | [swift-paseto](https://github.com/aidantwoods/swift-paseto) | Swift |  | · |  | · | · | · | · | · | · |  |
 | [instructure/paseto](https://github.com/instructure/paseto) | Rust | paseto (crates.io) 2.0.2+1.0.3 | ✅ | ✅ | ✅ | ✅ |  |  |  |  |  |
 | [brycx/pasetors](https://github.com/brycx/pasetors) | Rust | pasetors (crates.io) 0.8.1 |  |  | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |
-| [rusty-paseto](https://github.com/rrrodzilla/rusty_paseto) | Rust | rusty_paseto (crates.io) 0.10.1 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [rusty-paseto](https://github.com/rrrodzilla/rusty_paseto) | Rust | rusty_paseto (crates.io) 0.10.1 | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ✅ | ✅ | ✅ |
 | [dustinsoftware/paseto.net](https://github.com/dustinsoftware/paseto.net) | .NET Standard | Paseto (NuGet) 1.1.2 |  |  | ✅ | ✅ |  |  |  |  |  |
-| [daviddesmet/paseto-dotnet](https://github.com/daviddesmet/paseto-dotnet) | .NET | Paseto.Core (NuGet) 1.6.2 | ✅ | ✅ | ✅ | ✅ | ⚠️ | ✅ | ⚠️ | ✅ | ✅ |
+| [daviddesmet/paseto-dotnet](https://github.com/daviddesmet/paseto-dotnet) | .NET | Paseto.Core (NuGet) 1.6.2 | ✅ | ✅ | ✅ | ✅ | ⚠️ | ⚠️ | ⚠️ | ✅ | ✅ |
 | [scottbrady91/IdentityModel](https://github.com/scottbrady91/IdentityModel) | .NET | ScottBrady.IdentityModel.Tokens.Paseto (NuGet) 3.1.1 |  | ✅ |  | ✅ |  |  |  |  |  |
 | [panva/paseto](https://github.com/panva/paseto) | JavaScript | paseto (npm) 4.0.1 | ✅ | ✅ |  | ✅ | ✅ | ✅ |  | ✅ | ✅ |
 | [paseto.js](https://github.com/sjudson/paseto.js) | JavaScript | paseto.js (npm) 0.1.7 | ✅ | ❌ | ✅ | ✅ |  |  |  |  |  |
 | [JPaseto](https://github.com/paseto-toolkit/jpaseto) | Java | dev.paseto:jpaseto (Maven) 0.7.0 | ✅ | ✅ | ✅ | ✅ |  |  |  |  |  |
-| [nbaars/paseto4j](https://github.com/nbaars/paseto4j) | Java | io.github.nbaars:paseto4j (Maven) 2026.2 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| [atholbro/paseto](https://github.com/atholbro/paseto) | Kotlin | net.aholbrook.paseto:paseto (Maven) 0.9.0 | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| [nbaars/paseto4j](https://github.com/nbaars/paseto4j) | Java | io.github.nbaars:paseto4j (Maven) 2026.2 | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ✅ | ✅ | ✅ |
+| [atholbro/paseto](https://github.com/atholbro/paseto) | Kotlin | net.aholbrook.paseto:paseto (Maven) 0.9.0 | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ | ✅ | ✅ |  |
 | [o1egl/paseto](https://github.com/o1egl/paseto) | Go | github.com/o1egl/paseto v1.0.0 | ✅ | ✅ | ✅ | ✅ |  |  |  |  |  |
 | [vk-rv/pvx](https://github.com/vk-rv/pvx) | Go | github.com/vk-rv/pvx v0.0.0-20210912195928-ac00bc32f6e7 |  |  | ✅ | ✅ | ⚠️ |  | ⚠️ | ✅ |  |
 | [lib/paseto](https://godoc.org/github.com/shuLhan/share/lib/paseto) | Go | github.com/shuLhan/share v0.53.1 |  |  | ✅ | ✅ |  |  |  |  |  |
@@ -37,16 +37,16 @@ Run on 2026-12-17, against `paragonie/paseto-io@909b5fee3db5aaad854cadcb991d0247
 | [mguymon/paseto.rb](https://github.com/mguymon/paseto.rb) | Ruby | paseto (RubyGems) 0.4.1 |  |  | ✅ | ✅ |  |  |  |  |  |
 | [Ianleeclark/Paseto](https://github.com/Ianleeclark/Paseto) | Elixir | paseto (Hex) 1.5.0 | ✅ | ✅ | ✅ | ✅ |  |  |  |  |  |
 | [peter-evans/paseto-lua](https://github.com/peter-evans/paseto-lua) | Lua | paseto (LuaRocks) 0.4.0 |  |  | ✅ | ✅ |  |  |  |  |  |
-| [PySETO](https://github.com/dajiaji/pyseto) | Python | pyseto (PyPI) 1.10.0 | ✅ | ✅ | ✅ | ✅ | ⚠️ | ✅ | ⚠️ | ✅ | ✅ |
-| [go-paseto](https://github.com/aidantwoods/go-paseto) | Go | aidanwoods.dev/go-paseto v1.6.0 |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |  |
+| [PySETO](https://github.com/dajiaji/pyseto) | Python | pyseto (PyPI) 1.10.0 | ✅ | ✅ | ✅ | ✅ | ⚠️ | ⚠️ | ⚠️ | ✅ | ✅ |
+| [go-paseto](https://github.com/aidantwoods/go-paseto) | Go | aidanwoods.dev/go-paseto v1.6.0 |  |  | ✅ | ✅ | ✅ | ⚠️ | ✅ | ✅ |  |
 | [bannable/paseto](https://github.com/bannable/paseto) | Ruby | ruby-paseto (RubyGems) 0.2.0 |  |  |  |  | ✅ | ⚠️ | ✅ | ⚠️ | ✅ |
 | [paseto-ts](https://github.com/auth70/paseto-ts) | TypeScript | paseto-ts (npm) 2.0.8 |  |  |  |  |  |  | ⚠️ | ✅ | ❔ |
 | [paseto-haskell](https://github.com/intricate/paseto-haskell) | Haskell |  |  |  |  |  | · | · | · | · |  |
 | [paseto_dart](https://github.com/nogipx/paseto_dart) | Dart |  |  |  |  |  |  |  | · | · | · |
 | [paseto-wasm](https://github.com/achmadk/paseto-wasm) | TypeScript | paseto-wasm (npm) 2.0.1 |  |  |  |  | ✅ | ⚠️ | ✅ | ✅ | ⚠️ |
-| [paseto-kit](https://github.com/Elalitareq/paseto-kit) | TypeScript | paseto-kit (npm) 0.2.1 |  |  |  |  | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [paseto-kit](https://github.com/Elalitareq/paseto-kit) | TypeScript | paseto-kit (npm) 0.2.1 |  |  |  |  | ✅ | ⚠️ | ✅ | ✅ | ✅ |
 | [Gaseto](https://github.com/atomfinger/gaseto) | Gleam |  |  |  |  |  | · | · | · | · |  |
-| [fast-paseto](https://github.com/CodingCogs-OSS/Fast-Paseto) | Python | fast-paseto (PyPI) 1.0.0 |  |  | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⚠️ |
+| [fast-paseto](https://github.com/CodingCogs-OSS/Fast-Paseto) | Python | fast-paseto (PyPI) 1.0.0 |  |  | ✅ | ✅ | ✅ | ⚠️ | ✅ | ✅ | ⚠️ |
 
 ➕ means it isn't listed on paseto.io, but the library has it. Blank means neither.
 
@@ -62,8 +62,6 @@ Run on 2026-12-17, against `paragonie/paseto-io@909b5fee3db5aaad854cadcb991d0247
   * Removed in 3.0
 * **v2.public** (absent)
   * Removed in 3.0
-* **v3.public** (partly)
-  * rejects valid signatures with a high S: ParagonIE\Paseto\Exception\PasetoException: Invalid signature for this message
 
 ### python-paseto (python-paseto (PyPI) 0.5.2)
 
@@ -82,11 +80,15 @@ Run on 2026-12-17, against `paragonie/paseto-io@909b5fee3db5aaad854cadcb991d0247
 
 A build can have only one version of public tokens ([#48](https://github.com/rrrodzilla/rusty_paseto/issues/48)), so this is four builds.
 
+* **v3.public** (partly)
+  * sometimes signs with a high S, which the reference implementation rejects
 
 ### daviddesmet/paseto-dotnet (Paseto.Core (NuGet) 1.6.2)
 
 * **v3.local** (partly)
   * accepts official vector 3-F-4, which must fail (base64url with stray bits at the end)
+* **v3.public** (partly)
+  * sometimes signs with a high S, which the reference implementation rejects
 * **v4.local** (partly)
   * accepts official vector 4-F-4, which must fail (base64url with stray bits at the end)
 
@@ -102,6 +104,16 @@ Its README says that PASETO support is deprecated. The code has been removed fro
   * creates claims tokens that others reject (1 of 11 accept them)
   * creates json-footer tokens that others reject (1 of 11 accept them)
   * creates text-footer tokens that others reject (1 of 11 accept them)
+
+### nbaars/paseto4j (io.github.nbaars:paseto4j (Maven) 2026.2)
+
+* **v3.public** (partly)
+  * sometimes signs with a high S, which the reference implementation rejects
+
+### atholbro/paseto (net.aholbrook.paseto:paseto (Maven) 0.9.0)
+
+* **v3.public** (partly)
+  * sometimes signs with a high S, which the reference implementation rejects
 
 ### o1egl/paseto (github.com/o1egl/paseto v1.0.0)
 
@@ -120,9 +132,16 @@ With a `nil` footer it creates tokens with the footer `null`. These tests pass `
 * **v3.local** (partly)
   * accepts official vector 3-F-4, which must fail (base64url with stray bits at the end)
   * accepts official vector 3-F-5, which must fail (base64url with = padding)
+* **v3.public** (partly)
+  * sometimes signs with a high S, which the reference implementation rejects
 * **v4.local** (partly)
   * accepts official vector 4-F-4, which must fail (base64url with stray bits at the end)
   * accepts official vector 4-F-5, which must fail (base64url with = padding)
+
+### go-paseto (aidanwoods.dev/go-paseto v1.6.0)
+
+* **v3.public** (partly)
+  * sometimes signs with a high S, which the reference implementation rejects
 
 ### bannable/paseto (ruby-paseto (RubyGems) 0.2.0)
 
@@ -131,6 +150,7 @@ It doesn't load in plain Ruby, because it uses `Singleton` without requiring it.
 * **v3.public** (partly)
   * can't create claims: Paseto::ParseError: invalid message encoding, must be UTF-8
   * can't read claims tokens from atholbro-paseto, fast-paseto, go-paseto, panva-paseto, paseto-kit, paseto-php, paseto-wasm, paseto4j, pasetors, pypaseto, pyseto, rusty-paseto: Paseto::ParseError: invalid payload encoding
+  * sometimes signs with a high S, which the reference implementation rejects
 * **v4.public** (partly)
   * can't create claims: Encoding::CompatibilityError: incompatible character encodings: ASCII-8BIT and UTF-8
   * can't read claims tokens from atholbro-paseto, fast-paseto, go-paseto, panva-paseto, paseto-kit, paseto-php, paseto-ts, paseto-wasm, paseto4j, pasetors, pvx, pypaseto, pyseto, python-paseto, rusty-paseto: Paseto::ParseError: invalid payload encoding
@@ -148,6 +168,7 @@ It doesn't load in plain Ruby, because it uses `Singleton` without requiring it.
 * **v3.public** (partly)
   * creates wrong json-footer tokens: changed the footer
   * creates wrong text-footer tokens: changed the footer
+  * sometimes signs with a high S, which the reference implementation rejects
 * **paserk** (partly)
   * writing k3.lid gives k3.lid.1WraTeMX8C2aMrLNiKrfRqmK3kdVAwUEkAiLOPK\_GfuE, not k3.lid.IDdICrjeVsTWhKnUa7lnotwaQ4BM8mxHeTnajaafI\_Cu
   * writing k3.sid gives k3.sid.2oYLKLHQx1wt70FpMNEbgm2hU3lhABgi2ioom4Sv\_Nq-, not k3.sid.ocTs7FUP2IuYAzZLeirGPeNGkuMOIujo5WUNhMnz0WvO
@@ -156,8 +177,15 @@ It doesn't load in plain Ruby, because it uses `Singleton` without requiring it.
   * writing k4.sid gives k4.sid.sqPDHhAdI6wAmoufUnGDClhz68prqq-EI3JPp2LBYBgV, not k4.sid.V6Pdzut92LmyTTXDCH1pMCcitXKiWu9FkhWeIBQOMAxi
   * writing k4.pid gives k4.pid.0h9HsmuzuoSuCL39Ax12aVBvsAD5shq40-t3wvYKICsy, not k4.pid.X9soOdgTHYP4HUWiZLPi09aFEU3t0oVUGWJZdZ0atSpg
 
+### paseto-kit (paseto-kit (npm) 0.2.1)
+
+* **v3.public** (partly)
+  * sometimes signs with a high S, which the reference implementation rejects
+
 ### fast-paseto (fast-paseto (PyPI) 1.0.0)
 
+* **v3.public** (partly)
+  * sometimes signs with a high S, which the reference implementation rejects
 * **paserk** (partly)
   * writing k4.lid gives k4.lid.-0xacv\_lSO7T3IRwindzjpw7smbfhpGLRXVEevobYnY, not k4.lid.liqdlTB5JBkGAGumxigYIYTK4G3jlMbDLvX-Q5LMj-XV
   * writing k4.sid gives k4.sid.iXmwzY2tVykUHqCpFrqSmMH8p7oWXXfYj6OeB6MXJns, not k4.sid.V6Pdzut92LmyTTXDCH1pMCcitXKiWu9FkhWeIBQOMAxi
@@ -165,26 +193,27 @@ It doesn't load in plain Ruby, because it uses `Singleton` without requiring it.
 
 ## Low S and high S in v3.public
 
-Every ECDSA signature has two valid forms, one with a low S and one with a high S. The PASETO
-spec doesn't prefer either. A library that rejects high S can't read about half of the tokens
-from one that makes both.
+Every ECDSA signature has two forms, one with a low S and one with a high S. The reference
+implementation, paragonie/paseto, only makes and only accepts low S. So it rejects some of the
+tokens from a library that makes both, and that counts as a problem in that library. Reading
+high S is only noted here. The PASETO spec and the official test vectors don't mention any of this.
 
 | Library | Reads low S | Reads high S | Makes |
 | --- | --- | --- | --- |
-| paseto-php | ✅ | ❌ | low |
-| pypaseto | ✅ | ✅ | low |
-| pasetors | ✅ | ✅ | low |
-| rusty-paseto | ✅ | ✅ | low and high |
-| paseto-dotnet | ✅ | ✅ | low and high |
-| panva-paseto | ✅ | ✅ | low |
-| paseto4j | ✅ | ✅ | low and high |
-| atholbro-paseto | ✅ | ✅ | low and high |
-| pyseto | ✅ | ✅ | low and high |
-| go-paseto | ✅ | ✅ | low and high |
-| ruby-paseto | ✅ | ✅ | low and high |
-| paseto-wasm | ✅ | ✅ | low and high |
-| paseto-kit | ✅ | ✅ | low and high |
-| fast-paseto | ✅ | ✅ | low and high |
+| paseto-php | ✅ yes | ✅ no | ✅ low |
+| pypaseto | ✅ yes | yes | ✅ low |
+| pasetors | ✅ yes | yes | ✅ low |
+| rusty-paseto | ✅ yes | yes | ⚠️ low and high |
+| paseto-dotnet | ✅ yes | yes | ⚠️ low and high |
+| panva-paseto | ✅ yes | yes | ✅ low |
+| paseto4j | ✅ yes | yes | ⚠️ low and high |
+| atholbro-paseto | ✅ yes | yes | ⚠️ low and high |
+| pyseto | ✅ yes | yes | ⚠️ low and high |
+| go-paseto | ✅ yes | yes | ⚠️ low and high |
+| ruby-paseto | ✅ yes | yes | ⚠️ low and high |
+| paseto-wasm | ✅ yes | yes | ⚠️ low and high |
+| paseto-kit | ✅ yes | yes | ⚠️ low and high |
+| fast-paseto | ✅ yes | yes | ⚠️ low and high |
 
 ## Who reads whose tokens
 

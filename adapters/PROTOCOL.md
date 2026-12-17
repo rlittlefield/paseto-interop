@@ -38,11 +38,12 @@ claim checks such as expiry if the library allows it, since some official test v
   "absent": {"v1.local": "why the library doesn't have it"},
   "untestable": {"paserk": "why it has it, but there's nothing to compare"},
   "remark": "something to know about using it, shown in the report",
+  "reference": true,
   "note": "an older release, kept for comparison: left out of the totals"
 }
 ```
 
 `features` is everything the library can do, whether or not paseto.io lists it. `absent` is for
-things paseto.io lists that the library doesn't have. The last four are optional. `run` and `build.sh` start in the adapter's
+things paseto.io lists that the library doesn't have. The last five are optional, and `reference` is only for paragonie/paseto: its verdict decides. `run` and `build.sh` start in the adapter's
 folder, with `$OUT` set to a folder that lasts between runs. `build.sh` installs the library at a
 pinned version there, and writes that version to `$OUT/VERSION`.

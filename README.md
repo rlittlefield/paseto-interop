@@ -34,14 +34,17 @@ ones show up in the report by themselves, as not tested yet. Then, for every ver
    [official test vectors](https://github.com/paseto-standard/test-vectors).
 3. Every library must **reject** tokens with an altered body, footer or implicit assertion, or the
    wrong key.
-4. For v3.public, every library must read signatures with a **low S and with a high S**. The
-   official vectors only have low S.
+4. For v3.public, every library must make signatures with a **low S**, and read them, as the
+   reference implementation does. The official vectors don't test this. The report also says which
+   libraries read signatures with a high S.
 5. For PASERK, every library must write and read the right `local`, `secret` and `public` keys, and
    write the right `lid`, `sid` and `pid`. Wrapped, sealed and password-protected keys aren't
    tested yet.
 
-No library is the reference. A token counts as good when most of the others that read it, and
-that pass the official vectors, accept it with the right contents. See `suite/judge.py`.
+[paragonie/paseto](https://github.com/paragonie/paseto) is the reference implementation, so a token
+counts as good when that accepts it with the right contents. It no longer has v1 and v2, and can't
+judge its own tokens. Those count as good when most of the other libraries that pass the official
+vectors accept them. The same goes for `--only` runs without `paseto-php`. See `suite/judge.py`.
 
 ## Adding a library
 

@@ -83,9 +83,10 @@ def render(results):
 
     out += ["## Low S and high S in v3.public", ""]
     out += [
-        "Every ECDSA signature has two valid forms, one with a low S and one with a high S. The PASETO",
-        "spec doesn't prefer either. A library that rejects high S can't read about half of the tokens",
-        "from one that makes both.",
+        "Every ECDSA signature has two forms, one with a low S and one with a high S. The reference",
+        "implementation, paragonie/paseto, only makes and only accepts low S. So it rejects some of the",
+        "tokens from a library that makes both, and that counts as a problem in that library. Reading",
+        "high S is only noted here. The PASETO spec and the official test vectors don't mention any of this.",
         "",
         "| Library | Reads low S | Reads high S | Makes |",
         "| --- | --- | --- | --- |",
@@ -93,9 +94,11 @@ def render(results):
     for library in results["libraries"]:
         s = library["features"]["v3.public"].get("s")
         if s:
-            reads = [{True: "✅", False: "❌", None: "–"}[s[f"reads {form} S"]] for form in ("low", "high")]
+            low = {True: "✅ yes", False: "❌ no", None: "–"}[s["reads low S"]]
+            high = {True: "yes", False: "✅ no", None: "–"}[s["reads high S"]]
             makes = " and ".join(s["makes"]) or "–"
-            out.append(f"| {library['adapter']} | {reads[0]} | {reads[1]} | {makes} |")
+            mark = "⚠️ " if "high" in s["makes"] else "✅ " if s["makes"] else ""
+            out.append(f"| {library['adapter']} | {low} | {high} | {mark}{makes} |")
     out.append("")
 
     out += ["## Who reads whose tokens", ""]

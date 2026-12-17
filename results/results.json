@@ -189,10 +189,8 @@
         },
         "v3.public": {
           "claimed": true,
-          "status": "partly",
-          "problems": [
-            "rejects valid signatures with a high S: ParagonIE\\Paseto\\Exception\\PasetoException: Invalid signature for this message"
-          ],
+          "status": "works",
+          "problems": [],
           "cases": {
             "basic": {
               "creates": true,
@@ -4929,8 +4927,10 @@
         },
         "v3.public": {
           "claimed": true,
-          "status": "works",
-          "problems": [],
+          "status": "partly",
+          "problems": [
+            "sometimes signs with a high S, which the reference implementation rejects"
+          ],
           "cases": {
             "basic": {
               "creates": true,
@@ -6634,8 +6634,10 @@
         },
         "v3.public": {
           "claimed": true,
-          "status": "works",
-          "problems": [],
+          "status": "partly",
+          "problems": [
+            "sometimes signs with a high S, which the reference implementation rejects"
+          ],
           "cases": {
             "basic": {
               "creates": true,
@@ -10559,8 +10561,10 @@
         },
         "v3.public": {
           "claimed": true,
-          "status": "works",
-          "problems": [],
+          "status": "partly",
+          "problems": [
+            "sometimes signs with a high S, which the reference implementation rejects"
+          ],
           "cases": {
             "basic": {
               "creates": true,
@@ -11856,8 +11860,10 @@
         },
         "v3.public": {
           "claimed": true,
-          "status": "works",
-          "problems": [],
+          "status": "partly",
+          "problems": [
+            "sometimes signs with a high S, which the reference implementation rejects"
+          ],
           "cases": {
             "basic": {
               "creates": true,
@@ -16939,8 +16945,10 @@
         },
         "v3.public": {
           "claimed": true,
-          "status": "works",
-          "problems": [],
+          "status": "partly",
+          "problems": [
+            "sometimes signs with a high S, which the reference implementation rejects"
+          ],
           "cases": {
             "basic": {
               "creates": true,
@@ -18031,8 +18039,10 @@
         },
         "v3.public": {
           "claimed": true,
-          "status": "works",
-          "problems": [],
+          "status": "partly",
+          "problems": [
+            "sometimes signs with a high S, which the reference implementation rejects"
+          ],
           "cases": {
             "basic": {
               "creates": true,
@@ -18729,7 +18739,8 @@
           "status": "partly",
           "problems": [
             "can't create claims: Paseto::ParseError: invalid message encoding, must be UTF-8",
-            "can't read claims tokens from atholbro-paseto, fast-paseto, go-paseto, panva-paseto, paseto-kit, paseto-php, paseto-wasm, paseto4j, pasetors, pypaseto, pyseto, rusty-paseto: Paseto::ParseError: invalid payload encoding"
+            "can't read claims tokens from atholbro-paseto, fast-paseto, go-paseto, panva-paseto, paseto-kit, paseto-php, paseto-wasm, paseto4j, pasetors, pypaseto, pyseto, rusty-paseto: Paseto::ParseError: invalid payload encoding",
+            "sometimes signs with a high S, which the reference implementation rejects"
           ],
           "cases": {
             "basic": {
@@ -19935,7 +19946,8 @@
           "status": "partly",
           "problems": [
             "creates wrong json-footer tokens: changed the footer",
-            "creates wrong text-footer tokens: changed the footer"
+            "creates wrong text-footer tokens: changed the footer",
+            "sometimes signs with a high S, which the reference implementation rejects"
           ],
           "cases": {
             "basic": {
@@ -20655,8 +20667,10 @@
         },
         "v3.public": {
           "claimed": true,
-          "status": "works",
-          "problems": [],
+          "status": "partly",
+          "problems": [
+            "sometimes signs with a high S, which the reference implementation rejects"
+          ],
           "cases": {
             "basic": {
               "creates": true,
@@ -21769,8 +21783,10 @@
         },
         "v3.public": {
           "claimed": true,
-          "status": "works",
-          "problems": [],
+          "status": "partly",
+          "problems": [
+            "sometimes signs with a high S, which the reference implementation rejects"
+          ],
           "cases": {
             "basic": {
               "creates": true,
