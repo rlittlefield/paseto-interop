@@ -286,7 +286,9 @@ def s_made(outcome, name):
 def judge_s(outcome, name):
     """Whether a library reads low S and high S signatures, and which it makes.
 
-    Reading high S isn't counted as a problem: the spec doesn't forbid it, and it breaks nothing.
+    Reading high S isn't counted as a problem. PASETO's maintainers say it shouldn't be accepted, but
+    chose not to require that, as some ECDSA libraries can't be made that strict:
+    https://github.com/paseto-standard/test-vectors/commit/32d7406591eb022f9eff88abb84106dd9d42c0f2
     """
     found, problems = {}, []
     for case in ("low S", "high S"):

@@ -35,8 +35,8 @@ ones show up in the report by themselves, as not tested yet. Then, for every ver
 3. Every library must **reject** tokens with an altered body, footer or implicit assertion, or the
    wrong key.
 4. For v3.public, every library must make signatures with a **low S**, and read them, as the
-   reference implementation does. The official vectors don't test this. The report also says which
-   libraries read signatures with a high S.
+   reference implementation does. The official vectors have low S, but deliberately don't test that
+   high S is rejected, so the report only notes which libraries read it.
 5. For PASERK, every library must write and read the right `local`, `secret` and `public` keys, and
    write the right `lid`, `sid` and `pid`. Wrapped, sealed and password-protected keys aren't
    tested yet.

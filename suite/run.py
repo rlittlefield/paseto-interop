@@ -336,7 +336,7 @@ def s_form_jobs(good, keys):
     """Good v3.public tokens with a low S and with a high S.
 
     If (r, s) is a valid ECDSA signature then so is (r, n - s). The reference implementation only
-    accepts the low one. The spec and the official vectors don't mention it.
+    accepts the low one. The official vectors only have low S, and none tests for high S.
     """
     jobs = []
     for encoded, token, producer in good:
