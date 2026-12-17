@@ -3,19 +3,19 @@
 Checks that the PASETO libraries listed on [paseto.io](https://paseto.io) can read each other's
 tokens, and that each one does what paseto.io says it does.
 
-**The results are in [results/report.md](results/report.md)**, starting with a table of which kinds of
-test each library passed. They're in full in `results/results.json`.
-
 It covers v1 to v6. paseto.io doesn't list v5 and v6 yet, and the only ones here with those are
 paragonie/paseto, pypaseto and the code behind [paseto.io's own demo](https://paseto.io/demo).
+
+<!-- results: written by suite/readme.py, so don't edit this part -->
+<!-- end of results -->
 
 ## Running it
 
 ### On GitHub
 
 Run the [Interop workflow](../../actions/workflows/interop.yml) by hand (Actions › Interop › Run
-workflow). It shows the report on the run's page, and has it as a download too. It doesn't change the
-results in this repository. The run only fails if something breaks, such as a library that
+workflow). It shows the report on the run's page, and has it as a download too. A full run on `main`
+also commits the new results here, including the table above. The run only fails if something breaks, such as a library that
 doesn't build, and not because of what the tests find.
 
 ### On a Mac

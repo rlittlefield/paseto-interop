@@ -1,5 +1,5 @@
 #!/bin/bash
-# Runs the whole suite in a VMPal VM, and writes results/report.md and results/results.json.
+# Runs the whole suite in a VMPal VM, and writes results/ and the table in README.md.
 # None of the libraries run on this Mac.
 #
 #   ./run.sh                     everything
@@ -67,6 +67,7 @@ mkdir -p "$results"
 for file in report.md results.json; do
   vmpal cp --admin "$VM:$HOME_IN_VM/project/results/$file" "$results/$file"
 done
+if [ -z "$only" ]; then python3 suite/readme.py; fi
 echo
 echo "Wrote $results/report.md and $results/results.json"
 exit $status

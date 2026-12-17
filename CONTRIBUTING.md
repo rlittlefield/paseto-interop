@@ -19,9 +19,8 @@ See the [README](README.md#running-it).
 2. Keep adapters honest: use only the library's public API, and don't work around its bugs. If
    something fails, check that it's the library's fault and not the adapter's.
 3. Include `paseto-php` in your runs, as paragonie/paseto is the reference implementation.
-4. If your change affects the results, include the new `results/report.md` and
-   `results/results.json` from a full run. On GitHub, they're in the run's `results` download.
-   Don't edit them by hand.
+4. Don't include changes to `results/` or to the table in the README. The workflow updates them when
+   it's run on `main`. If your change affects the results, link to a run in your fork instead.
 5. The keys in `suite/keys.json` are public and only for these tests. Never add a real key.
 6. We aren't doing a formal DCO. If you make a pull request here, you are
    certifying that the code you provided is yours to give, and you are
