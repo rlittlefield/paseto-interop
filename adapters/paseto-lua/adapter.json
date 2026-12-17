@@ -1,0 +1,10 @@
+{
+  "library": "peter-evans/paseto-lua",
+  "package": "paseto (LuaRocks)",
+  "run": [
+    "sh",
+    "-c",
+    "eval \"$(luarocks --lua-version 5.1 --tree \"$OUT/rocks\" path)\" && exec lua5.1 adapter.lua"
+  ],
+  "features": ["v2.local", "v2.public"]
+}

@@ -1,0 +1,6 @@
+{
+  "library": "authenticvision/libpaseto",
+  "package": "github.com/authenticvision/libpaseto",
+  "run": ["sh", "-c", "exec \"$OUT/adapter\""],
+  "features": ["v2.local", "v2.public"]
+}

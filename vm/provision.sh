@@ -11,4 +11,9 @@ apt-get install -y -qq --no-install-recommends \
   nodejs npm node-gyp \
   php-cli php-gmp php-mbstring php-curl php-xml php-bcmath composer \
   ruby-full bundler \
+  cmake libcjson-dev \
+  lua5.1 liblua5.1-0-dev luarocks \
+  elixir erlang-dev erlang-crypto erlang-public-key erlang-ssl \
+  openjdk-25-jdk-headless maven \
+  dotnet-sdk-10.0 \
   > /dev/null

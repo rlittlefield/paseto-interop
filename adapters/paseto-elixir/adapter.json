@@ -1,0 +1,10 @@
+{
+  "library": "Ianleeclark/Paseto",
+  "package": "paseto (Hex)",
+  "run": [
+    "sh",
+    "-c",
+    "MIX_ENV=prod MIX_DEPS_PATH=\"$OUT/deps\" MIX_BUILD_PATH=\"$OUT/build\" exec mix run --no-compile --no-deps-check adapter.exs"
+  ],
+  "features": ["v1.local", "v1.public", "v2.local", "v2.public"]
+}

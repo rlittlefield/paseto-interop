@@ -1,0 +1,20 @@
+{
+  "library": "nbaars/paseto4j",
+  "package": "io.github.nbaars:paseto4j (Maven)",
+  "run": [
+    "sh",
+    "-c",
+    "exec java --enable-native-access=ALL-UNNAMED -cp \"$OUT/classes:$OUT/lib/*\" Main"
+  ],
+  "features": [
+    "v1.local",
+    "v1.public",
+    "v2.local",
+    "v2.public",
+    "v3.local",
+    "v3.public",
+    "v4.local",
+    "v4.public",
+    "paserk"
+  ]
+}

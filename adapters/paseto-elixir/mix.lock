@@ -1,0 +1,7 @@
+%{
+  "blake2": {:hex, :blake2, "1.0.4", "8263c69a191142922bc2510f1ffc0de0ae96e8c3bd5e2ad3fac7e87aed94c8b1", [:mix], [], "hexpm", "e9f4120d163ba14d86304195e50745fa18483e6ad2be94c864ae449bbdd6a189"},
+  "elixir_make": {:hex, :elixir_make, "0.10.1", "f5a44ab6b48421de1c4fd33c147e22cd2f82fd86e8a9a4d24809d466cad63c5e", [:mix], [], "hexpm", "ce1eaa234bc87f0279718e793fd6f8ad35b4e8ee8d412329e3879eee8d40adba"},
+  "hkdf": {:hex, :hkdf, "0.2.0", "be3c4f88b3bbc565b75e039befb057de1eed8d794dd241bed264e53271e704c8", [:mix], [], "hexpm", "ab23e116b734b72a031d20cbf922ba424a0fb8ea824747edb060b0bb18b9eca6"},
+  "libsalty2": {:hex, :libsalty2, "0.3.0", "c83cd97f7096fc9104ee23c3ab22a9db55d48ca3fe028e6e6bfb8ec47fed9294", [:make, :mix], [{:elixir_make, "~> 0.4", [hex: :elixir_make, repo: "hexpm", optional: false]}], "hexpm", "99cea3f717df672d518536fda7abadee692bac92a76d418db4683d5fb54c1f9a"},
+  "paseto": {:hex, :paseto, "1.5.0", "35e1864757baf3a580b64527769186f1a8d15f56f2904408de9668b7d1616acc", [:mix], [{:blake2, "~> 1.0", [hex: :blake2, repo: "hexpm", optional: false]}, {:hkdf, "~> 0.2.0", [hex: :hkdf, repo: "hexpm", optional: false]}, {:libsalty2, "~> 0.3.0", [hex: :libsalty2, repo: "hexpm", optional: false]}], "hexpm", "abfa9cc70a80c75c38d8c4d169dc99e9acd5cdfaa7c155081ced8dc68becd932"},
+}

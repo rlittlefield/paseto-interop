@@ -12,7 +12,7 @@ tokens, and that each one does what paseto.io says it does.
 ./run.sh
 ```
 
-This needs a Mac with [VMPal](https://vmpal.app). Nothing from these libraries runs on the Mac
+This needs a Mac with VMPal. Nothing from these libraries runs on the Mac
 itself. The first run creates a small Linux VM called `paseto-interop`, and installs the
 languages and libraries in it, which takes several minutes. Later runs only rebuild what changed.
 
