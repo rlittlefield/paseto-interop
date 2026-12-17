@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="../_shared/dotnet/adapter.props" />
+  <ItemGroup>
+    <PackageReference Include="Paseto" Version="[1.1.2]" />
+  </ItemGroup>
+</Project>

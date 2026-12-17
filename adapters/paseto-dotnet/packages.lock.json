@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "Paseto.Core": {
+        "type": "Direct",
+        "requested": "[1.6.2, 1.6.2]",
+        "resolved": "1.6.2",
+        "contentHash": "Xj1rILN8+VhotRSa7lAO1qyywT0jSsuw3npWx2ruWScXgI8I9sPC8SUXwczZtyTAASrcEh063sJMctyJVWzuAg==",
+        "dependencies": {
+          "BouncyCastle.Cryptography": "2.7.0",
+          "NaCl.Core": "2.2.1"
+        }
+      },
+      "BouncyCastle.Cryptography": {
+        "type": "Transitive",
+        "resolved": "2.7.0",
+        "contentHash": "U+12df8UEWHgBi04YVf/Lgi2dy3SItlIYvHjjEVa/BngCQIzDCDRBk50DDByCfDvSbe5pRNFr3b7UrVK2kMcLw=="
+      },
+      "NaCl.Core": {
+        "type": "Transitive",
+        "resolved": "2.2.1",
+        "contentHash": "tPlKQvHDwTiwUINQGEHX5jT2oR23WlWWWAEL8SNoSaVFOOw2sXfKx+rGCpOcHLzvBKT9H5EQw7NgkgbJEhr9xw=="
+      }
+    }
+  }
+}

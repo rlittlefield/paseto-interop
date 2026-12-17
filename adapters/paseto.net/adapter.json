@@ -1,0 +1,6 @@
+{
+  "library": "dustinsoftware/paseto.net",
+  "package": "Paseto (NuGet)",
+  "run": ["sh", "-c", "exec dotnet \"$OUT/bin/adapter.dll\""],
+  "features": ["v2.local", "v2.public"]
+}

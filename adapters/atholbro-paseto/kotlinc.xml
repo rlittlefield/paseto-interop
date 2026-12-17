@@ -1,0 +1,15 @@
+<!-- The Kotlin compiler. Ubuntu's is too old for this library. -->
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>interop</groupId>
+  <artifactId>kotlinc</artifactId>
+  <version>0</version>
+  <packaging>pom</packaging>
+  <dependencies>
+    <dependency>
+      <groupId>org.jetbrains.kotlin</groupId>
+      <artifactId>kotlin-compiler-embeddable</artifactId>
+      <version>2.3.20</version>
+    </dependency>
+  </dependencies>
+</project>

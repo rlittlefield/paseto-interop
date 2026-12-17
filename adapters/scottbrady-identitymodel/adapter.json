@@ -1,0 +1,7 @@
+{
+  "library": "scottbrady91/IdentityModel",
+  "package": "ScottBrady.IdentityModel.Tokens.Paseto (NuGet)",
+  "run": ["sh", "-c", "exec dotnet \"$OUT/bin/adapter.dll\""],
+  "features": ["v1.public", "v2.public"],
+  "remark": "Its README says that PASETO support is deprecated. The code has been removed from the repository, but the package is still on NuGet."
+}

@@ -3,3 +3,5 @@ node_modules/
 target/
 vendor/
 results/partial/
+bin/
+obj/

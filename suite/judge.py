@@ -7,6 +7,7 @@ there are any. A library is never its own judge.
 
 import base64
 import collections
+import datetime
 import hashlib
 import json
 
@@ -43,11 +44,25 @@ def same_json(left, right):
         return False
 
 
+def same_claims(left, right):
+    """The same JSON, where +00:00 and Z are the same in times, as some libraries rewrite them."""
+    if same_json(left, right):
+        return True
+    try:
+        left, right = json.loads(left), json.loads(right)
+        for claims in (left, right):
+            for name in {"exp", "nbf", "iat"} & claims.keys():
+                claims[name] = datetime.datetime.fromisoformat(claims[name])
+        return left == right
+    except (AttributeError, TypeError, ValueError):
+        return False
+
+
 def read_problem(job, answer):
     """Why this answer to a decode job is wrong, or None if it's right."""
     if "error" in answer:
         return answer["error"] or "failed without a message"
-    if not same_json(answer.get("payload"), job["expected"]):
+    if not same_claims(answer.get("payload"), job["expected"]):
         return f"wrong payload: {str(answer.get('payload'))[:200]}"
     footer = answer.get("footer")
     if footer is not None and not same_json(footer, job["footer"]):

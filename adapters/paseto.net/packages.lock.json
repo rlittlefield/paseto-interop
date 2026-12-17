@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net10.0": {
+      "Paseto": {
+        "type": "Direct",
+        "requested": "[1.1.2, 1.1.2]",
+        "resolved": "1.1.2",
+        "contentHash": "z6+YKy1TgUspldTquaw8z9WD6493SFt6Ll0Dj4YzH8oC41hxNnU2nYiI1aw5yWRw22Q8UT02f8QgI4MI/cwepw==",
+        "dependencies": {
+          "dpm-libsodium-net": "0.13.0"
+        }
+      },
+      "dpm-libsodium-net": {
+        "type": "Transitive",
+        "resolved": "0.13.0",
+        "contentHash": "KjfPZZyueAZYPiGc2WbumWeUGYWk+qahs2syd8+XmEQk9YfglFcTsaWr7T2/TLdTZQWNcBD4SRnWFDY7E+/J9A==",
+        "dependencies": {
+          "NETStandard.Library": "1.6.1",
+          "libsodium": "1.0.16"
+        }
+      },
+      "libsodium": {
+        "type": "Transitive",
+        "resolved": "1.0.16",
+        "contentHash": "rdqn+/u7cwwjMwEAiPEDfCCv8+rOo8MFSb4ImxbC1toyP5dOVwQVTkWt6gDPj8S6SypoE/9rRgBz6I/qjJvzqw==",
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "1.0.1"
+        }
+      },
+      "Microsoft.NETCore.Platforms": {
+        "type": "Transitive",
+        "resolved": "1.1.0",
+        "contentHash": "kz0PEW2lhqygehI/d6XsPCQzD7ff7gUJaVGPVETX611eadGsA3A877GdSlU0LRVMCTH/+P3o2iDTak+S08V2+A=="
+      },
+      "NETStandard.Library": {
+        "type": "Transitive",
+        "resolved": "1.6.1",
+        "contentHash": "WcSp3+vP+yHNgS8EV5J7pZ9IRpeDuARBPN28by8zqff1wJQXm26PVU8L3/fYLBJVU7BtDyqNVWq2KlCVvSSR4A==",
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "1.1.0"
+        }
+      }
+    }
+  }
+}
