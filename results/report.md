@@ -10,17 +10,17 @@ Run on 2026-12-17, against `paragonie/paseto-io@909b5fee3db5aaad854cadcb991d0247
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [paragonie/paseto](https://github.com/paragonie/paseto) | v3 v4 v5 v6 | ✅ 40 | ✅ 329 | ✅ 44 | ✅ 40 | ✅ 80 | ✅ | ✅ 36 |
 | [pypaseto](https://github.com/rlittlefield/pypaseto) | v2 v3 v4 v5 v6 | ✅ 48 | ✅ 557 | ✅ 56 | ✅ 40 | ✅ 92 | ✅ | ✅ 45 |
-| [python-paseto](https://github.com/purificant/python-paseto) | v2 v4 | ✅ 18 | ✅ 350 | ✅ 24 | ❌ 0/2 | ✅ 32 | – | ❌ 0/6 |
+| [python-paseto](https://github.com/purificant/python-paseto) | v2 v4 | ✅ 18 | ✅ 350 | ✅ 24 | ❌ 0/2 | ✅ 32 | – | ❌ 0/6, 12 unsupported |
 | [instructure/paseto](https://github.com/instructure/paseto) | v1 v2 | ✅ 16 | ✅ 264 | ✅ 24 | – | ✅ 24 | – | – |
 | [brycx/pasetors](https://github.com/brycx/pasetors) | v2 v3.public v4 | ✅ 23 | ✅ 422 | ✅ 27 | ✅ 2 | ✅ 42 | ✅ | ✅ 24 |
-| [rusty-paseto](https://github.com/rrrodzilla/rusty_paseto) | v1 v2 v3 v4 | ✅ 36 | ✅ 585 | ✅ 48 | ✅ 4 | ✅ 64 | ❌ | ✅ 14 |
+| [rusty-paseto](https://github.com/rrrodzilla/rusty_paseto) | v1 v2 v3 v4 | ✅ 36 | ✅ 585 | ✅ 48 | ✅ 4 | ✅ 64 | ❌ | ✅ 18, 18 unsupported |
 | [dustinsoftware/paseto.net](https://github.com/dustinsoftware/paseto.net) | v2 | ✅ 8 | ✅ 176 | ✅ 12 | – | ✅ 12 | – | – |
 | [daviddesmet/paseto-dotnet](https://github.com/daviddesmet/paseto-dotnet) | v1 v2 v3 v4 | ✅ 36 | ✅ 585 | ✅ 48 | ⚠️ 2/4 | ✅ 64 | ❌ | ✅ 36 |
 | [scottbrady91/IdentityModel](https://github.com/scottbrady91/IdentityModel) | v1.public v2.public | ✅ 8 | ✅ 136 | ✅ 6 | – | ✅ 12 | – | – |
-| [panva/paseto](https://github.com/panva/paseto) | v1 v2.public v3 v4.public | ✅ 27 | ✅ 416 | ✅ 30 | ✅ 2 | ✅ 48 | ✅ | ✅ 30 |
+| [panva/paseto](https://github.com/panva/paseto) | v1 v2.public v3 v4.public | ✅ 27 | ✅ 416 | ✅ 30 | ✅ 2 | ✅ 48 | ✅ | ✅ 30, 4 unsupported |
 | [paseto.js](https://github.com/sjudson/paseto.js) | v1 v2 | ⚠️ 12/16 | ✅ 264 | ✅ 24 | – | ✅ 24 | – | – |
 | [JPaseto](https://github.com/paseto-toolkit/jpaseto) | v1 v2 | ✅ 16 | ✅ 264 | ✅ 24 | – | ✅ 24 | – | – |
-| [nbaars/paseto4j](https://github.com/nbaars/paseto4j) | v1 v2 v3 v4 | ✅ 36 | ✅ 585 | ✅ 48 | ✅ 4 | ✅ 64 | ❌ | ✅ 18 |
+| [nbaars/paseto4j](https://github.com/nbaars/paseto4j) | v1 v2 v3 v4 | ✅ 36 | ✅ 585 | ✅ 48 | ✅ 4 | ✅ 64 | ❌ | ✅ 18, 18 unsupported |
 | [atholbro/paseto](https://github.com/atholbro/paseto) | v1 v2 v3 v4 | ✅ 36 | ✅ 585 | ✅ 48 | ✅ 4 | ✅ 64 | ❌ | – |
 | [o1egl/paseto](https://github.com/o1egl/paseto) | v1 v2 | ✅ 16 | ✅ 264 | ✅ 24 | – | ✅ 24 | – | – |
 | [vk-rv/pvx](https://github.com/vk-rv/pvx) | v2 v3.local v4 | ✅ 23 | ✅ 425 | ✅ 33 | ⚠️ 2/4 | ✅ 42 | – | – |
@@ -35,16 +35,16 @@ Run on 2026-12-17, against `paragonie/paseto-io@909b5fee3db5aaad854cadcb991d0247
 | [paseto-ts](https://github.com/auth70/paseto-ts) | v4 | ✅ 10 | ✅ 174 | ✅ 12 | ❌ 0/2 | ✅ 20 | – | – |
 | [paseto-wasm](https://github.com/achmadk/paseto-wasm) | v3 v4 | ⚠️ 18/20 | ✅ 321 | ✅ 24 | ✅ 4 | ✅ 40 | ❌ | ⚠️ 12/18 |
 | [paseto-kit](https://github.com/Elalitareq/paseto-kit) | v3 v4 | ✅ 20 | ✅ 321 | ✅ 24 | ✅ 4 | ✅ 40 | ❌ | ✅ 18 |
-| [fast-paseto](https://github.com/CodingCogs-OSS/Fast-Paseto) | v2 v3 v4 | ✅ 28 | ✅ 497 | ✅ 36 | ✅ 4 | ✅ 52 | ❌ | ⚠️ 6/9 |
-| [paseto.io sandbox](https://paseto.io/demo) | v3 v4 v5 v6 | ✅ 40 | ✅ 381 | ✅ 44 | ✅ 40 | ✅ 80 | ❌ | ✅ 24 |
+| [fast-paseto](https://github.com/CodingCogs-OSS/Fast-Paseto) | v2 v3 v4 | ✅ 28 | ✅ 497 | ✅ 36 | ✅ 4 | ✅ 52 | ❌ | ⚠️ 6/9, 18 unsupported |
+| [paseto.io sandbox](https://paseto.io/demo) | v3 v4 v5 v6 | ✅ 40 | ✅ 381 | ✅ 44 | ✅ 40 | ✅ 80 | ❌ | ✅ 24, 12 unsupported |
 
 * **Creates tokens**: others read its tokens with the right contents
-* **Reads tokens**: it reads the other libraries' tokens
+* **Reads tokens**: it reads every library's good tokens, including its own. Tokens from libraries that sign with a high S are left out for paragonie/paseto's v3.public, as it rejects those on purpose
 * **Official vectors**: it reads the official tokens
 * **Rejects malformed**: it rejects the official tokens that must fail
 * **Rejects forged**: it rejects tokens with changed contents or the wrong key
 * **Signs low S**: its v3.public signatures always have a low S, as the reference implementation requires
-* **PASERK**: it reads and writes keys and key IDs correctly
+* **PASERK**: it reads and writes keys and key IDs correctly. Unsupported counts what it can't do for versions that it has the tokens of
 
 Not tested yet: [swift-paseto](https://github.com/aidantwoods/swift-paseto), [paseto-haskell](https://github.com/intricate/paseto-haskell), [paseto_dart](https://github.com/nogipx/paseto_dart), [Gaseto](https://github.com/atomfinger/gaseto).
 
@@ -89,6 +89,15 @@ list it, but the library has it. Blank means neither.
 | [Gaseto](https://github.com/atomfinger/gaseto) | Gleam |  |  |  |  |  | · | · | · | · |  |  |  |  |  |
 | [fast-paseto](https://github.com/CodingCogs-OSS/Fast-Paseto) | Python | fast-paseto (PyPI) 1.0.0 |  |  | ✅ | ✅ | ✅ | ⚠️ | ✅ | ✅ |  |  |  |  | ⚠️ |
 | [paseto.io sandbox](https://paseto.io/demo) | JavaScript | github.com/paragonie/paseto-io 909b5fe |  |  |  |  | ➕ | ➕⚠️ | ➕ | ➕ | ➕ | ➕ | ➕ | ➕ | ➕ |
+
+## Unsupported PASERK operations
+
+* **python-paseto**: writing k2.local, reading k2.local, writing k2.secret, reading k2.secret, writing k2.public, reading k2.public, writing k2.lid, writing k2.sid, writing k2.pid, writing k4.lid, writing k4.sid, writing k4.pid
+* **rusty-paseto**: writing k1.local, reading k1.local, writing k1.secret, reading k1.secret, writing k1.public, reading k1.public, writing k1.lid, writing k1.sid, writing k1.pid, writing k3.local, reading k3.local, writing k3.secret, reading k3.secret, writing k3.public, reading k3.public, writing k3.lid, writing k3.sid, writing k3.pid
+* **panva/paseto**: writing k2.sid, writing k2.pid, writing k4.sid, writing k4.pid
+* **nbaars/paseto4j**: writing k1.local, reading k1.local, writing k1.secret, reading k1.secret, writing k1.public, reading k1.public, writing k1.lid, writing k1.sid, writing k1.pid, writing k2.local, reading k2.local, writing k2.secret, reading k2.secret, writing k2.public, reading k2.public, writing k2.lid, writing k2.sid, writing k2.pid
+* **fast-paseto**: writing k2.local, reading k2.local, writing k2.secret, reading k2.secret, writing k2.public, reading k2.public, writing k2.lid, writing k2.sid, writing k2.pid, writing k3.local, reading k3.local, writing k3.secret, reading k3.secret, writing k3.public, reading k3.public, writing k3.lid, writing k3.sid, writing k3.pid
+* **paseto.io sandbox**: writing k3.lid, writing k3.sid, writing k3.pid, writing k4.lid, writing k4.sid, writing k4.pid, writing k5.lid, writing k5.sid, writing k5.pid, writing k6.lid, writing k6.sid, writing k6.pid
 
 ## Problems
 
@@ -140,6 +149,11 @@ A build can have only one version of public tokens ([#48](https://github.com/rrr
 ### scottbrady91/IdentityModel (ScottBrady.IdentityModel.Tokens.Paseto (NuGet) 3.1.1)
 
 Its README says that PASETO support is deprecated. The code has been removed from the repository, but the package is still on NuGet.
+
+
+### panva/paseto (paseto (npm) 4.0.1)
+
+Only what's built in is tested. Its README has examples for adding v2.local and v4.local, and k2 and k4 key IDs also need an extension.
 
 
 ### paseto.js (paseto.js (npm) 0.1.7)

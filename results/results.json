@@ -1067,6 +1067,7 @@
             "writing k6.sid",
             "writing k6.pid"
           ],
+          "unsupported": [],
           "correct": [
             36,
             36
@@ -2500,6 +2501,7 @@
             "writing k6.sid",
             "writing k6.pid"
           ],
+          "unsupported": [],
           "correct": [
             45,
             45
@@ -3291,6 +3293,20 @@
             "reading k4.public fails: Error: Incorrect padding"
           ],
           "works": [],
+          "unsupported": [
+            "writing k2.local",
+            "reading k2.local",
+            "writing k2.secret",
+            "reading k2.secret",
+            "writing k2.public",
+            "reading k2.public",
+            "writing k2.lid",
+            "writing k2.sid",
+            "writing k2.pid",
+            "writing k4.lid",
+            "writing k4.sid",
+            "writing k4.pid"
+          ],
           "correct": [
             0,
             6
@@ -4974,6 +4990,7 @@
             "writing k4.sid",
             "writing k4.pid"
           ],
+          "unsupported": [],
           "correct": [
             24,
             24
@@ -6305,21 +6322,45 @@
             "writing k2.local",
             "reading k2.local",
             "writing k2.secret",
+            "reading k2.secret",
             "writing k2.public",
+            "reading k2.public",
             "writing k2.lid",
             "writing k2.sid",
             "writing k2.pid",
             "writing k4.local",
             "reading k4.local",
             "writing k4.secret",
+            "reading k4.secret",
             "writing k4.public",
+            "reading k4.public",
             "writing k4.lid",
             "writing k4.sid",
             "writing k4.pid"
           ],
+          "unsupported": [
+            "writing k1.local",
+            "reading k1.local",
+            "writing k1.secret",
+            "reading k1.secret",
+            "writing k1.public",
+            "reading k1.public",
+            "writing k1.lid",
+            "writing k1.sid",
+            "writing k1.pid",
+            "writing k3.local",
+            "reading k3.local",
+            "writing k3.secret",
+            "reading k3.secret",
+            "writing k3.public",
+            "reading k3.public",
+            "writing k3.lid",
+            "writing k3.sid",
+            "writing k3.pid"
+          ],
           "correct": [
-            14,
-            14
+            18,
+            18
           ]
         }
       },
@@ -8116,6 +8157,7 @@
             "writing k4.sid",
             "writing k4.pid"
           ],
+          "unsupported": [],
           "correct": [
             36,
             36
@@ -9508,6 +9550,12 @@
             "writing k4.public",
             "reading k4.public"
           ],
+          "unsupported": [
+            "writing k2.sid",
+            "writing k2.pid",
+            "writing k4.sid",
+            "writing k4.pid"
+          ],
           "correct": [
             30,
             30
@@ -9517,7 +9565,7 @@
       "package": "paseto (npm)",
       "version": "4.0.1",
       "note": null,
-      "remark": null,
+      "remark": "Only what's built in is tested. Its README has examples for adding v2.local and v4.local, and k2 and k4 key IDs also need an extension.",
       "build_error": null,
       "adapter": "panva-paseto"
     },
@@ -12171,6 +12219,26 @@
             "writing k4.lid",
             "writing k4.sid",
             "writing k4.pid"
+          ],
+          "unsupported": [
+            "writing k1.local",
+            "reading k1.local",
+            "writing k1.secret",
+            "reading k1.secret",
+            "writing k1.public",
+            "reading k1.public",
+            "writing k1.lid",
+            "writing k1.sid",
+            "writing k1.pid",
+            "writing k2.local",
+            "reading k2.local",
+            "writing k2.secret",
+            "reading k2.secret",
+            "writing k2.public",
+            "reading k2.public",
+            "writing k2.lid",
+            "writing k2.sid",
+            "writing k2.pid"
           ],
           "correct": [
             18,
@@ -18834,6 +18902,7 @@
             "writing k4.sid",
             "writing k4.pid"
           ],
+          "unsupported": [],
           "correct": [
             36,
             36
@@ -20705,6 +20774,7 @@
             "writing k4.sid",
             "writing k4.pid"
           ],
+          "unsupported": [],
           "correct": [
             18,
             18
@@ -22024,6 +22094,7 @@
             "writing k4.public",
             "reading k4.public"
           ],
+          "unsupported": [],
           "correct": [
             12,
             18
@@ -22793,6 +22864,7 @@
             "writing k4.sid",
             "writing k4.pid"
           ],
+          "unsupported": [],
           "correct": [
             18,
             18
@@ -23965,6 +24037,26 @@
             "writing k4.public",
             "reading k4.public"
           ],
+          "unsupported": [
+            "writing k2.local",
+            "reading k2.local",
+            "writing k2.secret",
+            "reading k2.secret",
+            "writing k2.public",
+            "reading k2.public",
+            "writing k2.lid",
+            "writing k2.sid",
+            "writing k2.pid",
+            "writing k3.local",
+            "reading k3.local",
+            "writing k3.secret",
+            "reading k3.secret",
+            "writing k3.public",
+            "reading k3.public",
+            "writing k3.lid",
+            "writing k3.sid",
+            "writing k3.pid"
+          ],
           "correct": [
             6,
             9
@@ -25027,6 +25119,20 @@
             "reading k6.secret",
             "writing k6.public",
             "reading k6.public"
+          ],
+          "unsupported": [
+            "writing k3.lid",
+            "writing k3.sid",
+            "writing k3.pid",
+            "writing k4.lid",
+            "writing k4.sid",
+            "writing k4.pid",
+            "writing k5.lid",
+            "writing k5.sid",
+            "writing k5.pid",
+            "writing k6.lid",
+            "writing k6.sid",
+            "writing k6.pid"
           ],
           "correct": [
             24,

@@ -308,14 +308,19 @@ def judge_s(outcome, name):
 
 
 def judge_paserk(outcome, name):
-    problems, works = [], []
+    problems, works, unsupported = [], [], []
     tried = 0
+    has = outcome.adapters[name]["features"]
     for job in outcome.paserk_jobs:
         answer = outcome.paserks.get((name, job["id"]))
+        action = "writing" if job["op"] == "paserk-encode" else "reading"
         if answer is None or answer.get("unsupported"):
+            # Only a gap if the library has the tokens that this key is for
+            purpose = "local" if job["type"] in ("local", "lid") else "public"
+            if f"{job['version']}.{purpose}" in has:
+                unsupported.append(f"{action} {job['case']}")
             continue
         tried += 1
-        action = "writing" if job["op"] == "paserk-encode" else "reading"
         got = answer.get("paserk" if action == "writing" else "key")
         if got == job["expected"]:
             works.append(f"{action} {job['case']}")
@@ -324,7 +329,13 @@ def judge_paserk(outcome, name):
         else:
             problems.append(f"{action} {job['case']} gives {short(got, 70)}, not {short(job['expected'], 70)}")
     status = "works" if works and not problems else "partly" if works else "broken"
-    return {"status": status, "problems": problems, "works": works, "correct": [len(works), tried]}
+    return {
+        "status": status,
+        "problems": problems,
+        "works": works,
+        "unsupported": unsupported,
+        "correct": [len(works), tried],
+    }
 
 
 def results(outcome, matrix, adapters, token_features):

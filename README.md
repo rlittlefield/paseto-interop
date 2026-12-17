@@ -17,17 +17,17 @@ From the run on 2026-12-17. The [full report](results/report.md) has the reason 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [paragonie/paseto](https://github.com/paragonie/paseto) | v3 v4 v5 v6 | ✅ 40 | ✅ 329 | ✅ 44 | ✅ 40 | ✅ 80 | ✅ | ✅ 36 |
 | [pypaseto](https://github.com/rlittlefield/pypaseto) | v2 v3 v4 v5 v6 | ✅ 48 | ✅ 557 | ✅ 56 | ✅ 40 | ✅ 92 | ✅ | ✅ 45 |
-| [python-paseto](https://github.com/purificant/python-paseto) | v2 v4 | ✅ 18 | ✅ 350 | ✅ 24 | ❌ 0/2 | ✅ 32 | – | ❌ 0/6 |
+| [python-paseto](https://github.com/purificant/python-paseto) | v2 v4 | ✅ 18 | ✅ 350 | ✅ 24 | ❌ 0/2 | ✅ 32 | – | ❌ 0/6, 12 unsupported |
 | [instructure/paseto](https://github.com/instructure/paseto) | v1 v2 | ✅ 16 | ✅ 264 | ✅ 24 | – | ✅ 24 | – | – |
 | [brycx/pasetors](https://github.com/brycx/pasetors) | v2 v3.public v4 | ✅ 23 | ✅ 422 | ✅ 27 | ✅ 2 | ✅ 42 | ✅ | ✅ 24 |
-| [rusty-paseto](https://github.com/rrrodzilla/rusty_paseto) | v1 v2 v3 v4 | ✅ 36 | ✅ 585 | ✅ 48 | ✅ 4 | ✅ 64 | ❌ | ✅ 14 |
+| [rusty-paseto](https://github.com/rrrodzilla/rusty_paseto) | v1 v2 v3 v4 | ✅ 36 | ✅ 585 | ✅ 48 | ✅ 4 | ✅ 64 | ❌ | ✅ 18, 18 unsupported |
 | [dustinsoftware/paseto.net](https://github.com/dustinsoftware/paseto.net) | v2 | ✅ 8 | ✅ 176 | ✅ 12 | – | ✅ 12 | – | – |
 | [daviddesmet/paseto-dotnet](https://github.com/daviddesmet/paseto-dotnet) | v1 v2 v3 v4 | ✅ 36 | ✅ 585 | ✅ 48 | ⚠️ 2/4 | ✅ 64 | ❌ | ✅ 36 |
 | [scottbrady91/IdentityModel](https://github.com/scottbrady91/IdentityModel) | v1.public v2.public | ✅ 8 | ✅ 136 | ✅ 6 | – | ✅ 12 | – | – |
-| [panva/paseto](https://github.com/panva/paseto) | v1 v2.public v3 v4.public | ✅ 27 | ✅ 416 | ✅ 30 | ✅ 2 | ✅ 48 | ✅ | ✅ 30 |
+| [panva/paseto](https://github.com/panva/paseto) | v1 v2.public v3 v4.public | ✅ 27 | ✅ 416 | ✅ 30 | ✅ 2 | ✅ 48 | ✅ | ✅ 30, 4 unsupported |
 | [paseto.js](https://github.com/sjudson/paseto.js) | v1 v2 | ⚠️ 12/16 | ✅ 264 | ✅ 24 | – | ✅ 24 | – | – |
 | [JPaseto](https://github.com/paseto-toolkit/jpaseto) | v1 v2 | ✅ 16 | ✅ 264 | ✅ 24 | – | ✅ 24 | – | – |
-| [nbaars/paseto4j](https://github.com/nbaars/paseto4j) | v1 v2 v3 v4 | ✅ 36 | ✅ 585 | ✅ 48 | ✅ 4 | ✅ 64 | ❌ | ✅ 18 |
+| [nbaars/paseto4j](https://github.com/nbaars/paseto4j) | v1 v2 v3 v4 | ✅ 36 | ✅ 585 | ✅ 48 | ✅ 4 | ✅ 64 | ❌ | ✅ 18, 18 unsupported |
 | [atholbro/paseto](https://github.com/atholbro/paseto) | v1 v2 v3 v4 | ✅ 36 | ✅ 585 | ✅ 48 | ✅ 4 | ✅ 64 | ❌ | – |
 | [o1egl/paseto](https://github.com/o1egl/paseto) | v1 v2 | ✅ 16 | ✅ 264 | ✅ 24 | – | ✅ 24 | – | – |
 | [vk-rv/pvx](https://github.com/vk-rv/pvx) | v2 v3.local v4 | ✅ 23 | ✅ 425 | ✅ 33 | ⚠️ 2/4 | ✅ 42 | – | – |
@@ -42,16 +42,16 @@ From the run on 2026-12-17. The [full report](results/report.md) has the reason 
 | [paseto-ts](https://github.com/auth70/paseto-ts) | v4 | ✅ 10 | ✅ 174 | ✅ 12 | ❌ 0/2 | ✅ 20 | – | – |
 | [paseto-wasm](https://github.com/achmadk/paseto-wasm) | v3 v4 | ⚠️ 18/20 | ✅ 321 | ✅ 24 | ✅ 4 | ✅ 40 | ❌ | ⚠️ 12/18 |
 | [paseto-kit](https://github.com/Elalitareq/paseto-kit) | v3 v4 | ✅ 20 | ✅ 321 | ✅ 24 | ✅ 4 | ✅ 40 | ❌ | ✅ 18 |
-| [fast-paseto](https://github.com/CodingCogs-OSS/Fast-Paseto) | v2 v3 v4 | ✅ 28 | ✅ 497 | ✅ 36 | ✅ 4 | ✅ 52 | ❌ | ⚠️ 6/9 |
-| [paseto.io sandbox](https://paseto.io/demo) | v3 v4 v5 v6 | ✅ 40 | ✅ 381 | ✅ 44 | ✅ 40 | ✅ 80 | ❌ | ✅ 24 |
+| [fast-paseto](https://github.com/CodingCogs-OSS/Fast-Paseto) | v2 v3 v4 | ✅ 28 | ✅ 497 | ✅ 36 | ✅ 4 | ✅ 52 | ❌ | ⚠️ 6/9, 18 unsupported |
+| [paseto.io sandbox](https://paseto.io/demo) | v3 v4 v5 v6 | ✅ 40 | ✅ 381 | ✅ 44 | ✅ 40 | ✅ 80 | ❌ | ✅ 24, 12 unsupported |
 
 * **Creates tokens**: others read its tokens with the right contents
-* **Reads tokens**: it reads the other libraries' tokens
+* **Reads tokens**: it reads every library's good tokens, including its own. Tokens from libraries that sign with a high S are left out for paragonie/paseto's v3.public, as it rejects those on purpose
 * **Official vectors**: it reads the official tokens
 * **Rejects malformed**: it rejects the official tokens that must fail
 * **Rejects forged**: it rejects tokens with changed contents or the wrong key
 * **Signs low S**: its v3.public signatures always have a low S, as the reference implementation requires
-* **PASERK**: it reads and writes keys and key IDs correctly
+* **PASERK**: it reads and writes keys and key IDs correctly. Unsupported counts what it can't do for versions that it has the tokens of
 
 Not tested yet: [swift-paseto](https://github.com/aidantwoods/swift-paseto), [paseto-haskell](https://github.com/intricate/paseto-haskell), [paseto_dart](https://github.com/nogipx/paseto_dart), [Gaseto](https://github.com/atomfinger/gaseto).
 <!-- end of results -->

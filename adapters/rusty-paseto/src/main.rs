@@ -38,11 +38,12 @@ macro_rules! public {
     }};
 }
 
+// The library only documents PASERK for v2 and v4.
 #[cfg(any(feature = "v2", feature = "v4"))]
 macro_rules! paserk {
-    ($job:ident, $version:ty) => {{
+    ($job:ident, $version:ty, $paserk_version:ty) => {{
         use harness::{key, paserk};
-        use rusty_paseto::paserk::{FromPaserk, ToPaserk};
+        use rusty_paseto::paserk::{FromPaserk, PaserkPublic, PaserkSecret, ToPaserk};
         let raw = $job.key();
         let id = $job.kind.ends_with("id");
         match ($job.op.as_str(), $job.kind.as_str()) {
@@ -61,6 +62,12 @@ macro_rules! paserk {
             }
             ("paserk-decode", "local") => {
                 key(PasetoSymmetricKey::<$version, Local>::try_from_paserk_str(&$job.paserk)?.as_ref())
+            }
+            ("paserk-decode", "secret") => {
+                key(PaserkSecret::<$paserk_version>::try_from($job.paserk.as_str())?.as_ref())
+            }
+            ("paserk-decode", "public") => {
+                key(PaserkPublic::<$paserk_version>::try_from($job.paserk.as_str())?.as_ref())
             }
             _ => unsupported($job),
         }
@@ -113,7 +120,7 @@ fn answer(job: &Job) -> Answer {
             &PasetoAsymmetricPublicKey::<V2, Public>::from(&Key::<32>::try_from(&raw[..])?)
         ),
         #[cfg(feature = "v2")]
-        (_, "v2.local" | "v2.lid" | "v2.secret" | "v2.sid" | "v2.public" | "v2.pid") => paserk!(job, V2),
+        (_, "v2.local" | "v2.lid" | "v2.secret" | "v2.sid" | "v2.public" | "v2.pid") => paserk!(job, V2, rusty_paseto::paserk::K2),
 
         #[cfg(feature = "v3")]
         ("encode" | "decode", "v3.local") => local!(job, V3, 32, set_implicit_assertion, implicit(job)),
@@ -139,7 +146,7 @@ fn answer(job: &Job) -> Answer {
             implicit(job)
         ),
         #[cfg(feature = "v4")]
-        (_, "v4.local" | "v4.lid" | "v4.secret" | "v4.sid" | "v4.public" | "v4.pid") => paserk!(job, V4),
+        (_, "v4.local" | "v4.lid" | "v4.secret" | "v4.sid" | "v4.public" | "v4.pid") => paserk!(job, V4, rusty_paseto::paserk::K4),
         _ => unsupported(job),
     }
 }

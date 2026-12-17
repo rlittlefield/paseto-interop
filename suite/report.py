@@ -19,12 +19,14 @@ def label(library):
 
 CATEGORIES = {
     "Creates tokens": "others read its tokens with the right contents",
-    "Reads tokens": "it reads the other libraries' tokens",
+    "Reads tokens": "it reads every library's good tokens, including its own. Tokens from libraries that sign with a "
+    "high S are left out for paragonie/paseto's v3.public, as it rejects those on purpose",
     "Official vectors": "it reads the official tokens",
     "Rejects malformed": "it rejects the official tokens that must fail",
     "Rejects forged": "it rejects tokens with changed contents or the wrong key",
     "Signs low S": "its v3.public signatures always have a low S, as the reference implementation requires",
-    "PASERK": "it reads and writes keys and key IDs correctly",
+    "PASERK": "it reads and writes keys and key IDs correctly. Unsupported counts what it can't do for "
+    "versions that it has the tokens of",
 }
 
 
@@ -61,6 +63,10 @@ def scores(library):
     }
 
 
+def unsupported(library):
+    return library["features"]["paserk"].get("unsupported", [])
+
+
 def score_cell(category, good, total):
     if not total:
         return "–"
@@ -82,6 +88,8 @@ def by_library(results):
     out += ["|" + " --- |" * (len(CATEGORIES) + 2)]
     for library in tested(results):
         cells = [score_cell(name, *score) for name, score in scores(library).items()]
+        if unsupported(library):
+            cells[-1] += f", {len(unsupported(library))} unsupported"  # PASERK is the last column
         out.append("| " + " | ".join([label(library)[0], versions(library), *cells]) + " |")
     out += ["", *(f"* **{name}**: {meaning}" for name, meaning in CATEGORIES.items())]
     missing = [library for library in results["libraries"] if library not in tested(results)]
@@ -110,6 +118,12 @@ def render(results):
         cells = [symbol(library["features"][f]) for f in FEATURES]
         out.append("| " + " | ".join([name, library["language"], tested, *cells]) + " |")
     out.append("")
+
+    gaps = [library for library in results["libraries"] if unsupported(library)]
+    if gaps:
+        out += ["## Unsupported PASERK operations", ""]
+        out += [f"* **{library['library']}**: {', '.join(unsupported(library))}" for library in gaps]
+        out.append("")
 
     out += ["## Problems", ""]
     for library in results["libraries"]:
@@ -188,6 +202,8 @@ def summary(results):
         for name, (good, total) in scores(library).items():
             failed = "FAIL" if name == "Signs low S" else f"FAIL {total - good} of {total}"
             cells.append("-" if not total else "pass" if good == total else failed)
+        if unsupported(library):
+            cells[-1] += f", {len(unsupported(library))} unsupported"
         rows.append([library["adapter"], versions(library), *cells])
     widths = [max(len(row[column]) for row in rows) for column in range(len(rows[0]))]
     lines = ["", *("  ".join(cell.ljust(w) for cell, w in zip(row, widths)).rstrip() for row in rows)]

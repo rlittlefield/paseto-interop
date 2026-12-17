@@ -14,5 +14,6 @@
     "v3.public",
     "v4.public",
     "paserk"
-  ]
+  ],
+  "remark": "Only what's built in is tested. Its README has examples for adding v2.local and v4.local, and k2 and k4 key IDs also need an extension."
 }
